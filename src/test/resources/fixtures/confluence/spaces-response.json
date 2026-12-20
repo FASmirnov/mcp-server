@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "key": "BA",
+      "name": "Business Analysis",
+      "type": "global",
+      "description": {"plain": {"value": "Пространство бизнес-анализа", "representation": "plain"}},
+      "homepage": {"id": "123300"}
+    },
+    {
+      "key": "DEV",
+      "name": "Development",
+      "type": "global",
+      "description": {"plain": {"value": "Техническая документация"}},
+      "homepage": {"id": "200000"}
+    }
+  ],
+  "start": 0,
+  "limit": 2,
+  "size": 2,
+  "_links": {"base": "https://confluence.company.local"}
+}

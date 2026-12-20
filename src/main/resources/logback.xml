@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!--
+      STDOUT is reserved for MCP JSON-RPC messages.
+      Every log statement must go to STDERR (or to a file configured at runtime).
+    -->
+    <conversionRule conversionWord="maskedMsg"
+                    class="com.company.fas.mcp.common.util.MaskingMessageConverter"/>
+
+    <appender name="STDERR" class="ch.qos.logback.core.ConsoleAppender">
+        <target>System.err</target>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %maskedMsg%n</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="STDERR"/>
+    </root>
+
+    <!-- MCP SDK transport logs every JSON message on DEBUG; keep it quiet by default. -->
+    <logger name="io.modelcontextprotocol" level="WARN"/>
+</configuration>

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "10000",
+    "key": "DEMO",
+    "name": "Demo Project",
+    "description": "Демонстрационный проект",
+    "projectTypeKey": "software",
+    "lead": {"name": "ivanov", "displayName": "Иван Иванов"}
+  },
+  {
+    "id": "10001",
+    "key": "BA",
+    "name": "Business Analysis",
+    "projectTypeKey": "business",
+    "lead": {"name": "petrova", "displayName": "Анна Петрова"}
+  }
+]

@@ -1,0 +1,5 @@
+[
+  {"id": "summary", "name": "Summary", "custom": false},
+  {"id": "customfield_10010", "name": "Sprint", "custom": true},
+  {"id": "customfield_10011", "name": "Story Points", "custom": true}
+]

@@ -1,0 +1,61 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+# Native distribution produced by jpackage
+dist/
+
+# Locally installed toolchain (JDK / Maven)
+.tools/
+
+### Local configuration: must never contain real tokens ###
+config/application.yml
+config/application-*.yml
+*.local.yml
+!config/application-example.yml
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+# ...but the MCP server definition and launch config are shared
+.vscode/*
+!.vscode/mcp.json
+!.vscode/launch.json
+
+### Logs ###
+*.log
+logs/
+
+### Mac OS ###
+.DS_Store
+# Office lock files
+~$*

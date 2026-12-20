@@ -1,0 +1,42 @@
+{
+  "id": "10001",
+  "key": "DEMO-1",
+  "fields": {
+    "summary": "Требования к личному кабинету",
+    "description": "Описание требований к личному кабинету клиента.",
+    "status": {"id": "1", "name": "Open"},
+    "priority": {"id": "2", "name": "High"},
+    "issuetype": {"id": "10001", "name": "Story"},
+    "assignee": {"name": "ivanov", "displayName": "Иван Иванов"},
+    "reporter": {"name": "petrova", "displayName": "Анна Петрова"},
+    "creator": {"name": "petrova", "displayName": "Анна Петрова"},
+    "created": "2024-01-10T09:15:00.000+0300",
+    "updated": "2024-02-01T12:00:00.000+0300",
+    "duedate": "2024-03-01",
+    "project": {"key": "DEMO", "name": "Demo Project"},
+    "labels": ["requirements"],
+    "components": [{"id": "10000", "name": "Backend"}],
+    "fixVersions": [{"id": "10001", "name": "1.0"}],
+    "versions": [{"id": "10002", "name": "0.9"}],
+    "resolution": {"id": "1", "name": "Fixed"},
+    "environment": "Chrome 120",
+    "parent": {"id": "10000", "key": "DEMO-100", "fields": {"summary": "Epic", "status": {"id": "1", "name": "Open"}}},
+    "subtasks": [
+      {"id": "10003", "key": "DEMO-3", "fields": {"summary": "Подзадача", "status": {"id": "1", "name": "Open"}}}
+    ],
+    "issuelinks": [
+      {
+        "id": "20000",
+        "type": {"id": "10000", "name": "Blocks", "inward": "is blocked by", "outward": "blocks"},
+        "outwardIssue": {"id": "10004", "key": "DEMO-4", "fields": {"summary": "Связанная задача", "status": {"id": "3", "name": "In Progress"}}}
+      },
+      {
+        "id": "20001",
+        "type": {"id": "10001", "name": "Relates", "inward": "relates to", "outward": "relates to"},
+        "inwardIssue": {"id": "10005", "key": "DEMO-5", "fields": {"summary": "Обратная связь", "status": {"id": "1", "name": "Open"}}}
+      }
+    ],
+    "customfield_10010": {"value": "Sprint 42"},
+    "customfield_10011": 42
+  }
+}

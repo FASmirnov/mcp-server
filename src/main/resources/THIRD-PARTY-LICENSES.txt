@@ -1,0 +1,41 @@
+FAS-Mcp — Third-Party Licenses
+===============================
+
+FAS-Mcp is licensed under the MIT License (see LICENSE). It bundles the
+following third-party libraries, each distributed under its own license.
+
+Project licenses
+----------------
+
+io.modelcontextprotocol.sdk:mcp-core               Apache License 2.0
+io.modelcontextprotocol.sdk:mcp-json-jackson2       Apache License 2.0
+com.fasterxml.jackson.core:jackson-databind         Apache License 2.0
+com.fasterxml.jackson.core:jackson-core             Apache License 2.0
+com.fasterxml.jackson.core:jackson-annotations      Apache License 2.0
+com.fasterxml.jackson.dataformat:jackson-dataformat-yaml  Apache License 2.0
+org.yaml:snakeyaml                                  Apache License 2.0
+org.jsoup:jsoup                                     MIT License
+org.openjfx:javafx-base                             GPLv2 + Classpath Exception
+org.openjfx:javafx-graphics                         GPLv2 + Classpath Exception
+org.openjfx:javafx-controls                         GPLv2 + Classpath Exception
+org.slf4j:slf4j-api                                 MIT License
+ch.qos.logback:logback-classic                      EPL-1.0 OR LGPL-2.1
+ch.qos.logback:logback-core                         EPL-1.0 OR LGPL-2.1
+org.jspecify:jspecify                               Apache License 2.0
+io.projectreactor:reactor-core                      Apache License 2.0
+org.reactivestreams:reactive-streams                CC0-1.0
+com.networknt:json-schema-validator                 Apache License 2.0
+com.ethlo.time:itu                                  Apache License 2.0
+
+Notes
+-----
+
+- JavaFX (OpenJFX) is licensed under GPLv2 with the Classpath Exception,
+  which permits use as a library in applications distributed under other
+  licenses. The license text is available at
+  https://openjdk.org/legal/gplv2+ce.html
+- Logback is dual-licensed under EPL-1.0 or LGPL-2.1; FAS-Mcp uses it
+  unmodified as a logging backend.
+- Full license texts are available in the source repositories of each
+  project and at https://www.apache.org/licenses/, https://opensource.org,
+  https://www.eclipse.org/legal/, and https://creativecommons.org/publicdomain/zero/1.0/.

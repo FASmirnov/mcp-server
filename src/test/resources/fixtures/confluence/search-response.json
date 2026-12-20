@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "id": "123456",
+      "title": "Требования к личному кабинету",
+      "status": "current",
+      "space": {"key": "BA", "name": "Business Analysis"},
+      "version": {"number": 7, "when": "2024-02-01T12:00:00.000+0300", "by": {"displayName": "Анна Петрова", "username": "petrova"}},
+      "_links": {"webui": "/pages/viewpage.action?pageId=123456", "base": "https://confluence.company.local"}
+    },
+    {
+      "id": "123457",
+      "title": "Глоссарий",
+      "status": "current",
+      "space": {"key": "BA", "name": "Business Analysis"},
+      "version": {"number": 2},
+      "_links": {"webui": "/pages/viewpage.action?pageId=123457"}
+    }
+  ],
+  "start": 0,
+  "limit": 2,
+  "size": 2,
+  "totalSize": 2,
+  "_links": {"base": "https://confluence.company.local"}
+}

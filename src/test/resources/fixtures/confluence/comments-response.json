@@ -1,0 +1,13 @@
+{
+  "results": [
+    {
+      "id": "40000",
+      "history": {"createdBy": {"displayName": "Иван Иванов", "username": "ivanov"}, "createdDate": "2024-02-02T10:00:00.000+0300"},
+      "body": {"view": {"value": "<p>Комментарий <strong>важный</strong></p>"}}
+    }
+  ],
+  "start": 0,
+  "limit": 1,
+  "size": 1,
+  "_links": {"base": "https://confluence.company.local"}
+}

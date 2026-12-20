@@ -1,0 +1,60 @@
+# Example configuration for FAS-Mcp.
+# Copy this file, adjust the values and pass it with --config <path> or FAS_MCP_CONFIG.
+#
+# NEVER commit real tokens. Use ${ENV_VAR} references and keep PATs in environment variables.
+
+server:
+  name: fas-mcp
+  version: 0.1.0
+
+jira:
+  enabled: true
+  base-url: https://jira.company.local
+  # auto | v2 | v3 - "auto" probes /rest/api/{v2,v3}/serverInfo once at startup
+  api-version: auto
+  pat: ${JIRA_PAT}
+  timeout: 30s
+
+confluence:
+  enabled: true
+  base-url: https://confluence.company.local
+  # auto | v1 - Confluence Data Center serves a single REST API at /rest/api;
+  # "auto" probes /rest/api/space?limit=1 once at startup
+  api-version: auto
+  pat: ${CONFLUENCE_PAT}
+  timeout: 30s
+
+http:
+  connect-timeout: 10s
+  proxy:
+    enabled: false
+    host: ""
+    port: 8080
+    username: ""
+    password: ""
+  ssl:
+    # Optional: JKS/PKCS12 trust store with corporate CA certificates
+    trust-store: ""
+    trust-store-password: ""
+    # Optional: PEM file with one or more CA certificates
+    ca-certificate: ""
+
+limits:
+  default-page-size: 50
+  max-page-size: 200
+  max-response-bytes: 10485760
+  max-page-content-chars: 200000
+  max-tree-depth: 3
+  max-tree-nodes: 200
+  max-retries: 2
+  max-retry-wait: 10s
+
+logging:
+  # TRACE | DEBUG | INFO | WARN | ERROR
+  level: INFO
+  mask-secrets: true
+  # Optional log file. Logs are always written to STDERR as well.
+  file: ""
+
+config:
+  file: ./config/application.yml

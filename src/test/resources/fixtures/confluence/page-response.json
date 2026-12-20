@@ -1,0 +1,18 @@
+{
+  "id": "123456",
+  "title": "Требования к личному кабинету",
+  "status": "current",
+  "space": {"key": "BA", "name": "Business Analysis"},
+  "version": {"number": 7, "when": "2024-02-01T12:00:00.000+0300", "by": {"displayName": "Анна Петрова"}},
+  "body": {
+    "storage": {
+      "value": "<h1>Требования</h1><p>Система должна поддерживать <strong>личный кабинет</strong>.</p><h2>Функции</h2><ul><li>Просмотр профиля</li><li>Смена пароля</li></ul><table><tbody><tr><th>Функция</th><th>Приоритет</th></tr><tr><td>Профиль</td><td>Высокий</td></tr></tbody></table><p><a href=\"https://example.local/spec\">Ссылка на спецификацию</a></p><ac:structured-macro ac:name=\"code\"><ac:plain-text-body><![CDATA[GET /api/profile]]></ac:plain-text-body></ac:structured-macro>",
+      "representation": "storage"
+    }
+  },
+  "ancestors": [
+    {"id": "123400", "title": "Бизнес-анализ", "status": "current", "_links": {"webui": "/pages/viewpage.action?pageId=123400"}},
+    {"id": "123300", "title": "Документация", "status": "current", "_links": {"webui": "/pages/viewpage.action?pageId=123300"}}
+  ],
+  "_links": {"webui": "/pages/viewpage.action?pageId=123456", "base": "https://confluence.company.local"}
+}
