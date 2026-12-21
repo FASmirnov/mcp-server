@@ -84,6 +84,20 @@ Desktop-коннекторы регистрируют те же tools с пре�
 Установщики для macOS/Linux/Windows собираются флагами `--installer` / `-Installer` на целевой ОС
 (`dmg`, `deb`/`rpm`, `msi`/`exe`). Подробности — в [docs/packaging.md](docs/packaging.md).
 
+Готовые установщики публикуются в [GitHub Releases](../../releases) для каждой версии.
+
+> **macOS:** установщики не подписаны (нет Apple Developer ID), поэтому Gatekeeper
+> блокирует их после скачивания («повреждён» / «move to Trash»). Это не поломка —
+> снимите quarantine-атрибут один раз:
+>
+> ```bash
+> xattr -d com.apple.quarantine ~/Downloads/FAS-Mcp-<version>.pkg   # для pkg
+> xattr -dr com.apple.quarantine /Applications/FAS-Mcp.app          # для приложения из dmg
+> ```
+>
+> После этого установщик и приложение работают штатно. На Windows SmartScreen
+> может показать предупреждение — «Подробнее → Выполнить в любом случае».
+
 ### 2. Создайте конфигурацию
 
 ```bash
