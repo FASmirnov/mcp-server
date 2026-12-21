@@ -1,8 +1,8 @@
-package com.company.fas.mcp.gitlab.tools;
+package com.fas.mcp.gitlab.tools;
 
-import com.company.fas.mcp.gitlab.GitlabClient;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.gitlab.GitlabClient;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.mcp.McpTool;
 
 import java.util.List;
 

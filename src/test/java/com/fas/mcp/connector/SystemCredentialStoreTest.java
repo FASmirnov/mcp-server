@@ -1,6 +1,6 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.auth.SecretString;
 import org.junit.jupiter.api.Test;
 
 import java.util.Optional;

@@ -1,11 +1,11 @@
-package com.company.fas.mcp.gitlab.tools;
+package com.fas.mcp.gitlab.tools;
 
-import com.company.fas.mcp.common.model.PageResult;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.gitlab.GitlabClient;
-import com.company.fas.mcp.mcp.McpTool;
-import com.company.fas.mcp.mcp.ToolArguments;
-import com.company.fas.mcp.mcp.ToolSchema;
+import com.fas.mcp.common.model.PageResult;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.gitlab.GitlabClient;
+import com.fas.mcp.mcp.McpTool;
+import com.fas.mcp.mcp.ToolArguments;
+import com.fas.mcp.mcp.ToolSchema;
 
 import java.util.LinkedHashMap;
 import java.util.Map;

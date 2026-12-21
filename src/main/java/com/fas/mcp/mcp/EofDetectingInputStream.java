@@ -1,4 +1,4 @@
-package com.company.fas.mcp.mcp;
+package com.fas.mcp.mcp;
 
 import java.io.FilterInputStream;
 import java.io.IOException;

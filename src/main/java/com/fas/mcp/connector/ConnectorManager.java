@@ -1,11 +1,11 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.config.ConfigException;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.mcp.McpTool;
-import com.company.fas.mcp.mcp.PrefixedMcpTool;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.config.ConfigException;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.mcp.McpTool;
+import com.fas.mcp.mcp.PrefixedMcpTool;
 
 import java.time.Duration;
 import java.util.ArrayList;
@@ -344,7 +344,7 @@ public final class ConnectorManager {
     }
 
     private static String message(Exception e) {
-        if (e instanceof com.company.fas.mcp.common.exception.FasMcpException atl) {
+        if (e instanceof com.fas.mcp.common.exception.FasMcpException atl) {
             return atl.toAgentMessage();
         }
         return e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage();

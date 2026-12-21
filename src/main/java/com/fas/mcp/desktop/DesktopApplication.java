@@ -1,6 +1,6 @@
-package com.company.fas.mcp.desktop;
+package com.fas.mcp.desktop;
 
-import com.company.fas.mcp.connector.ConnectorManager;
+import com.fas.mcp.connector.ConnectorManager;
 import javafx.application.Application;
 import javafx.stage.Stage;
 

@@ -1,4 +1,4 @@
-package com.company.fas.mcp.common.http;
+package com.fas.mcp.common.http;
 
 /**
  * TLS trust configuration.

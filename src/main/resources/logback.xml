@@ -5,7 +5,7 @@
       Every log statement must go to STDERR (or to a file configured at runtime).
     -->
     <conversionRule conversionWord="maskedMsg"
-                    class="com.company.fas.mcp.common.util.MaskingMessageConverter"/>
+                    class="com.fas.mcp.common.util.MaskingMessageConverter"/>
 
     <appender name="STDERR" class="ch.qos.logback.core.ConsoleAppender">
         <target>System.err</target>

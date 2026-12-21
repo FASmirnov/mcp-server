@@ -1,6 +1,6 @@
-package com.company.fas.mcp.gitlab;
+package com.fas.mcp.gitlab;
 
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
 
 /**
  * GitLab REST API v4 endpoints. Works for gitlab.com and self-hosted instances —

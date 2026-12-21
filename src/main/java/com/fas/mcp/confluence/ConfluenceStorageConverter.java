@@ -1,4 +1,4 @@
-package com.company.fas.mcp.confluence;
+package com.fas.mcp.confluence;
 
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;

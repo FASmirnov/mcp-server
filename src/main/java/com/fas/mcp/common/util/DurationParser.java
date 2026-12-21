@@ -1,4 +1,4 @@
-package com.company.fas.mcp.common.util;
+package com.fas.mcp.common.util;
 
 import java.time.Duration;
 import java.util.regex.Matcher;

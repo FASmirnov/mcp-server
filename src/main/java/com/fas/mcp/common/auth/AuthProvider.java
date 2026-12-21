@@ -1,4 +1,4 @@
-package com.company.fas.mcp.common.auth;
+package com.fas.mcp.common.auth;
 
 import java.nio.charset.StandardCharsets;
 import java.util.Base64;

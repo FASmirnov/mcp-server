@@ -1,16 +1,16 @@
-package com.company.fas.mcp.jira;
+package com.fas.mcp.jira;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.common.model.PageResult;
-import com.company.fas.mcp.jira.model.JiraComment;
-import com.company.fas.mcp.jira.model.JiraIssue;
-import com.company.fas.mcp.jira.model.JiraIssueDetails;
-import com.company.fas.mcp.jira.model.JiraIssueLink;
-import com.company.fas.mcp.jira.model.JiraProject;
-import com.company.fas.mcp.testutil.MockAtlassianServer;
-import com.company.fas.mcp.testutil.TestSupport;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.model.PageResult;
+import com.fas.mcp.jira.model.JiraComment;
+import com.fas.mcp.jira.model.JiraIssue;
+import com.fas.mcp.jira.model.JiraIssueDetails;
+import com.fas.mcp.jira.model.JiraIssueLink;
+import com.fas.mcp.jira.model.JiraProject;
+import com.fas.mcp.testutil.MockAtlassianServer;
+import com.fas.mcp.testutil.TestSupport;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -32,7 +32,7 @@ class JiraClientTest {
     void setUp() throws Exception {
         server = new MockAtlassianServer();
         ReadOnlyHttpClient httpClient = TestSupport.httpClient(server.baseUrl(),
-                com.company.fas.mcp.common.exception.AtlassianService.JIRA);
+                com.fas.mcp.common.exception.AtlassianService.JIRA);
         client = new JiraClient(httpClient, new JiraApiVersionResolver(httpClient, "v2"));
     }
 
@@ -67,7 +67,7 @@ class JiraClientTest {
     }
 
     private ReadOnlyHttpClient httpClient() {
-        return TestSupport.httpClient(server.baseUrl(), com.company.fas.mcp.common.exception.AtlassianService.JIRA);
+        return TestSupport.httpClient(server.baseUrl(), com.fas.mcp.common.exception.AtlassianService.JIRA);
     }
 
     @Test

@@ -1,10 +1,10 @@
-package com.company.fas.mcp.desktop;
+package com.fas.mcp.desktop;
 
-import com.company.fas.mcp.connector.ConnectorDescriptor;
-import com.company.fas.mcp.connector.ConnectorInstance;
-import com.company.fas.mcp.connector.ConnectorManager;
-import com.company.fas.mcp.connector.JsonConnectorStore;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.connector.ConnectorDescriptor;
+import com.fas.mcp.connector.ConnectorInstance;
+import com.fas.mcp.connector.ConnectorManager;
+import com.fas.mcp.connector.JsonConnectorStore;
+import com.fas.mcp.mcp.McpTool;
 import javafx.application.Platform;
 import javafx.beans.property.SimpleBooleanProperty;
 import javafx.beans.property.SimpleStringProperty;
@@ -476,7 +476,7 @@ final class ConnectorDesktopUI {
         Alert alert = new Alert(Alert.AlertType.ERROR);
         alert.setTitle(title);
         alert.setHeaderText(null);
-        String message = error instanceof com.company.fas.mcp.common.exception.FasMcpException atl
+        String message = error instanceof com.fas.mcp.common.exception.FasMcpException atl
                 ? atl.toAgentMessage()
                 : error.getMessage();
         alert.setContentText(message == null ? error.getClass().getSimpleName() : message);

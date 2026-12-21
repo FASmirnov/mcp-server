@@ -198,6 +198,21 @@ Claude Desktop **не раскрывает** `${VAR}` внутри блока `e
 
 Ожидается 10 инструментов.
 
+То же самое делает готовый probe (initialize → tools/list → опциональный tools/call):
+
+```bash
+java scripts/StdioProbe.java "$(command -v java)" \
+  target/fas-mcp-0.1.0-all.jar config/application.yml
+
+# с вызовом инструмента — 4-й аргумент это params tools/call:
+java scripts/StdioProbe.java "$(command -v java)" \
+  target/fas-mcp-0.1.0-all.jar config/application.yml \
+  '{"name":"get_projects","arguments":{}}'
+```
+
+На Windows classpath передаётся как есть (разделитель `;` внутри jar-списка
+формирует вызывающий).
+
 ### Логи
 
 Всё уходит в STDERR. Чтобы увидеть логи в клиенте, направьте их в файл:

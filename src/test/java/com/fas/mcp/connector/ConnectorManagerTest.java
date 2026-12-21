@@ -1,13 +1,13 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.common.http.ProxySettings;
-import com.company.fas.mcp.common.http.SslSettings;
-import com.company.fas.mcp.config.ConfigException;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.mcp.McpTool;
-import com.company.fas.mcp.mcp.ToolSchema;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.common.http.ProxySettings;
+import com.fas.mcp.common.http.SslSettings;
+import com.fas.mcp.config.ConfigException;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.mcp.McpTool;
+import com.fas.mcp.mcp.ToolSchema;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 

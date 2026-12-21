@@ -1,6 +1,6 @@
-package com.company.fas.mcp.bitbucket;
+package com.fas.mcp.bitbucket;
 
-import com.company.fas.mcp.common.model.PageResult;
+import com.fas.mcp.common.model.PageResult;
 
 import java.util.Map;
 

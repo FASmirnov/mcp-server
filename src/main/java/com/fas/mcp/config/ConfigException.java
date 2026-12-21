@@ -1,4 +1,4 @@
-package com.company.fas.mcp.config;
+package com.fas.mcp.config;
 
 /**
  * Raised when the configuration file is missing, malformed or incomplete.

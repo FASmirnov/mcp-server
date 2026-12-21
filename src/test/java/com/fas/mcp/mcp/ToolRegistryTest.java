@@ -1,8 +1,8 @@
-package com.company.fas.mcp.mcp;
+package com.fas.mcp.mcp;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.util.Json;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.util.Json;
 import io.modelcontextprotocol.server.McpServerFeatures;
 import io.modelcontextprotocol.spec.McpSchema;
 import org.junit.jupiter.api.Test;

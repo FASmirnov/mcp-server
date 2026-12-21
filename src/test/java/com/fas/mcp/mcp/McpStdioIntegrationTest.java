@@ -1,11 +1,11 @@
-package com.company.fas.mcp.mcp;
+package com.fas.mcp.mcp;
 
-import com.company.fas.mcp.application.ApplicationConfig;
-import com.company.fas.mcp.config.ConfigLoader;
-import com.company.fas.mcp.config.ConfigValidator;
-import com.company.fas.mcp.config.ResolvedConfig;
-import com.company.fas.mcp.testutil.MockAtlassianServer;
-import com.company.fas.mcp.testutil.TestSupport;
+import com.fas.mcp.application.ApplicationConfig;
+import com.fas.mcp.config.ConfigLoader;
+import com.fas.mcp.config.ConfigValidator;
+import com.fas.mcp.config.ResolvedConfig;
+import com.fas.mcp.testutil.MockAtlassianServer;
+import com.fas.mcp.testutil.TestSupport;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.AfterEach;

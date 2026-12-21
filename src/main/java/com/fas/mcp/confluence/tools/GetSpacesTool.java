@@ -1,12 +1,12 @@
-package com.company.fas.mcp.confluence.tools;
+package com.fas.mcp.confluence.tools;
 
-import com.company.fas.mcp.common.model.PageResult;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.confluence.ConfluenceClient;
-import com.company.fas.mcp.confluence.model.ConfluenceSpace;
-import com.company.fas.mcp.mcp.McpTool;
-import com.company.fas.mcp.mcp.ToolArguments;
-import com.company.fas.mcp.mcp.ToolSchema;
+import com.fas.mcp.common.model.PageResult;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.confluence.ConfluenceClient;
+import com.fas.mcp.confluence.model.ConfluenceSpace;
+import com.fas.mcp.mcp.McpTool;
+import com.fas.mcp.mcp.ToolArguments;
+import com.fas.mcp.mcp.ToolSchema;
 
 import java.util.LinkedHashMap;
 import java.util.Map;

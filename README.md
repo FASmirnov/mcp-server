@@ -127,7 +127,7 @@ java -jar target/fas-mcp-0.1.0-all.jar --config config/application.yml
 ```bash
 java -jar target/fas-mcp-0.1.0-all.jar --desktop
 # или
-java -cp target/fas-mcp-0.1.0-all.jar com.company.fas.mcp.desktop.DesktopApplication
+java -cp target/fas-mcp-0.1.0-all.jar com.fas.mcp.desktop.DesktopApplication
 ```
 
 В окне можно добавлять Jira/Confluence коннекторы через диалог, выбирать PAT или логин/пароль, проверять подключение,
@@ -278,7 +278,7 @@ STDIO-режим для MCP-клиентов тоже читает `connectors.j
 ## Разработка
 
 ```
-src/main/java/com/company/fas/mcp/
+src/main/java/com/fas/mcp/
 ├── application/     точка входа, сборка модулей
 ├── common/          HTTP-клиент (READ ONLY), auth, ошибки, утилиты
 ├── config/          загрузка и валидация YAML

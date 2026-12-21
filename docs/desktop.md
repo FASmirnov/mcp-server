@@ -18,7 +18,7 @@ Desktop-режим — это JavaFX-окно для настройки конн
 java -jar target/fas-mcp-0.1.0-all.jar --desktop
 
 # или напрямую класс
-java -cp target/fas-mcp-0.1.0-all.jar com.company.fas.mcp.desktop.DesktopApplication
+java -cp target/fas-mcp-0.1.0-all.jar com.fas.mcp.desktop.DesktopApplication
 ```
 
 Native-сборка (`./build.sh --native`, `build.ps1 -Native`) открывает desktop-режим по умолчанию:
@@ -50,7 +50,8 @@ STDIO-режим для MCP-клиентов использует тот же `c
 
 - По умолчанию используется **язык системы**; если он не `ru`/`en`, интерфейс будет на английском.
 - В главном окне внизу есть выбор языка: **Как в системе / Русский / English**. Выбор сохраняется
-  в Java Preferences (`/com/company/fas/mcp/ui`) и применяется сразу — окно перестраивается без перезапуска.
+  в Java Preferences (`/com/fas/mcp/ui`) и применяется сразу — окно перестраивается без перезапуска.
+  При первом запуске значение читается и из прежнего узла `/com/company/fas/mcp/ui`.
 - Локализованы только элементы desktop UI (кнопки, колонки, диалоги). Сообщения бэкенда
   (`ConnectorManager`, `ConfigException`) пока остаются на русском.
 

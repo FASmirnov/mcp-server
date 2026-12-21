@@ -1,15 +1,15 @@
-package com.company.fas.mcp.jira;
+package com.fas.mcp.jira;
 
-import com.company.fas.mcp.jira.model.JiraComment;
-import com.company.fas.mcp.jira.model.JiraCustomField;
-import com.company.fas.mcp.jira.model.JiraIssue;
-import com.company.fas.mcp.jira.model.JiraIssueDetails;
-import com.company.fas.mcp.jira.model.JiraIssueLink;
-import com.company.fas.mcp.jira.model.JiraIssueRef;
-import com.company.fas.mcp.jira.model.JiraProject;
-import com.company.fas.mcp.jira.model.JiraProjectRef;
-import com.company.fas.mcp.jira.model.JiraUser;
-import com.company.fas.mcp.jira.model.NamedRef;
+import com.fas.mcp.jira.model.JiraComment;
+import com.fas.mcp.jira.model.JiraCustomField;
+import com.fas.mcp.jira.model.JiraIssue;
+import com.fas.mcp.jira.model.JiraIssueDetails;
+import com.fas.mcp.jira.model.JiraIssueLink;
+import com.fas.mcp.jira.model.JiraIssueRef;
+import com.fas.mcp.jira.model.JiraProject;
+import com.fas.mcp.jira.model.JiraProjectRef;
+import com.fas.mcp.jira.model.JiraUser;
+import com.fas.mcp.jira.model.NamedRef;
 import com.fasterxml.jackson.databind.JsonNode;
 
 import java.util.ArrayList;

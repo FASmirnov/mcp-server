@@ -1,7 +1,7 @@
-package com.company.fas.mcp.common;
+package com.fas.mcp.common;
 
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.common.util.SecretMasker;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.util.SecretMasker;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 

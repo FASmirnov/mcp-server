@@ -1,4 +1,4 @@
-package com.company.fas.mcp.common.exception;
+package com.fas.mcp.common.exception;
 
 /**
  * Atlassian product a request is addressed to. Used to build service-specific error codes and messages.

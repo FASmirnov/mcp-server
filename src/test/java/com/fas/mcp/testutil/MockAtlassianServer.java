@@ -1,4 +1,4 @@
-package com.company.fas.mcp.testutil;
+package com.fas.mcp.testutil;
 
 import com.sun.net.httpserver.HttpExchange;
 import com.sun.net.httpserver.HttpServer;

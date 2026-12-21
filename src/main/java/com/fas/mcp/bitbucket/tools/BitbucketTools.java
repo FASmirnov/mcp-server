@@ -1,8 +1,8 @@
-package com.company.fas.mcp.bitbucket.tools;
+package com.fas.mcp.bitbucket.tools;
 
-import com.company.fas.mcp.bitbucket.BitbucketApi;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.bitbucket.BitbucketApi;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.mcp.McpTool;
 
 import java.util.List;
 

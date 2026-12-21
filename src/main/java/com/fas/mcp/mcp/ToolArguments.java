@@ -1,7 +1,7 @@
-package com.company.fas.mcp.mcp;
+package com.fas.mcp.mcp;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.ErrorCode;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,8 +1,8 @@
-package com.company.fas.mcp.jira;
+package com.fas.mcp.jira;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

@@ -1,4 +1,4 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;

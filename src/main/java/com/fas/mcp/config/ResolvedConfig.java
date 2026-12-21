@@ -1,8 +1,8 @@
-package com.company.fas.mcp.config;
+package com.fas.mcp.config;
 
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.confluence.ConfluenceConfig;
-import com.company.fas.mcp.jira.JiraConfig;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.confluence.ConfluenceConfig;
+import com.fas.mcp.jira.JiraConfig;
 
 import java.util.Optional;
 

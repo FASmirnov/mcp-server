@@ -1,12 +1,12 @@
-package com.company.fas.mcp.desktop;
+package com.fas.mcp.desktop;
 
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.common.util.DurationParser;
-import com.company.fas.mcp.connector.AuthMethod;
-import com.company.fas.mcp.connector.ConnectorDescriptor;
-import com.company.fas.mcp.connector.ConnectorInstance;
-import com.company.fas.mcp.connector.ConnectorManager;
-import com.company.fas.mcp.connector.CredentialMaterial;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.util.DurationParser;
+import com.fas.mcp.connector.AuthMethod;
+import com.fas.mcp.connector.ConnectorDescriptor;
+import com.fas.mcp.connector.ConnectorInstance;
+import com.fas.mcp.connector.ConnectorManager;
+import com.fas.mcp.connector.CredentialMaterial;
 import javafx.application.Platform;
 import javafx.geometry.Insets;
 import javafx.scene.control.Alert;
@@ -215,7 +215,7 @@ final class ConnectorDialog {
         task.setOnFailed(e -> Platform.runLater(() -> {
             button.setDisable(false);
             Throwable error = task.getException();
-            String message = error instanceof com.company.fas.mcp.common.exception.FasMcpException atl
+            String message = error instanceof com.fas.mcp.common.exception.FasMcpException atl
                     ? atl.toAgentMessage()
                     : error.getMessage();
             resultLabel.setText(UiText.t("ui.check.fail", message == null ? error.getClass().getSimpleName() : message));

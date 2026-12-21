@@ -1,22 +1,22 @@
-package com.company.fas.mcp.desktop;
+package com.fas.mcp.desktop;
 
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.common.http.ProxySettings;
-import com.company.fas.mcp.common.http.SslSettings;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.config.LoggingConfig;
-import com.company.fas.mcp.config.ResolvedConfig;
-import com.company.fas.mcp.config.ServerProperties;
-import com.company.fas.mcp.bitbucket.connector.BitbucketConnectorFactory;
-import com.company.fas.mcp.confluence.connector.ConfluenceConnectorFactory;
-import com.company.fas.mcp.connector.ConnectorFactory;
-import com.company.fas.mcp.connector.ConnectorManager;
-import com.company.fas.mcp.connector.ConnectorStore;
-import com.company.fas.mcp.connector.CredentialStore;
-import com.company.fas.mcp.gitlab.connector.GitlabConnectorFactory;
-import com.company.fas.mcp.jira.connector.JiraConnectorFactory;
-import com.company.fas.mcp.connector.JsonConnectorStore;
-import com.company.fas.mcp.connector.SystemCredentialStore;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.common.http.ProxySettings;
+import com.fas.mcp.common.http.SslSettings;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.config.LoggingConfig;
+import com.fas.mcp.config.ResolvedConfig;
+import com.fas.mcp.config.ServerProperties;
+import com.fas.mcp.bitbucket.connector.BitbucketConnectorFactory;
+import com.fas.mcp.confluence.connector.ConfluenceConnectorFactory;
+import com.fas.mcp.connector.ConnectorFactory;
+import com.fas.mcp.connector.ConnectorManager;
+import com.fas.mcp.connector.ConnectorStore;
+import com.fas.mcp.connector.CredentialStore;
+import com.fas.mcp.gitlab.connector.GitlabConnectorFactory;
+import com.fas.mcp.jira.connector.JiraConnectorFactory;
+import com.fas.mcp.connector.JsonConnectorStore;
+import com.fas.mcp.connector.SystemCredentialStore;
 
 import java.time.Duration;
 import java.util.List;
@@ -90,7 +90,7 @@ public final class DesktopConnectors {
     }
 
     public static boolean hasEnabledConnectors(ConnectorStore store) {
-        return store.load().stream().anyMatch(com.company.fas.mcp.connector.ConnectorInstance::enabled);
+        return store.load().stream().anyMatch(com.fas.mcp.connector.ConnectorInstance::enabled);
     }
 
 }

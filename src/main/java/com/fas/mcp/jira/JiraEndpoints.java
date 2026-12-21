@@ -1,6 +1,6 @@
-package com.company.fas.mcp.jira;
+package com.fas.mcp.jira;
 
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
 
 import java.util.Locale;
 

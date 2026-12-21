@@ -1,8 +1,8 @@
-package com.company.fas.mcp.gitlab.tools;
+package com.fas.mcp.gitlab.tools;
 
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.mcp.ToolArguments;
-import com.company.fas.mcp.mcp.ToolSchema;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.mcp.ToolArguments;
+import com.fas.mcp.mcp.ToolSchema;
 
 import java.util.Map;
 
@@ -38,15 +38,15 @@ final class GitlabToolArgs {
     static long iid(ToolArguments args) {
         long value = args.optionalInt("iid", -1, 1, Integer.MAX_VALUE);
         if (value < 0) {
-            throw new com.company.fas.mcp.common.exception.FasMcpException(
-                    com.company.fas.mcp.common.exception.ErrorCode.INVALID_ARGUMENTS,
+            throw new com.fas.mcp.common.exception.FasMcpException(
+                    com.fas.mcp.common.exception.ErrorCode.INVALID_ARGUMENTS,
                     "Параметр 'iid' обязателен.");
         }
         return value;
     }
 
     static Map<String, Object> pageResult(String key,
-                                          com.company.fas.mcp.common.model.PageResult<Map<String, Object>> page,
+                                          com.fas.mcp.common.model.PageResult<Map<String, Object>> page,
                                           int pageNumber) {
         Map<String, Object> result = new java.util.LinkedHashMap<>();
         result.put("page", pageNumber);

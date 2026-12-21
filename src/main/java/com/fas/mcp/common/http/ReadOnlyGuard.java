@@ -1,7 +1,7 @@
-package com.company.fas.mcp.common.http;
+package com.fas.mcp.common.http;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.ErrorCode;
 
 import java.util.Locale;
 import java.util.Set;

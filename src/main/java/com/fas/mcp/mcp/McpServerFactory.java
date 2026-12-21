@@ -1,6 +1,6 @@
-package com.company.fas.mcp.mcp;
+package com.fas.mcp.mcp;
 
-import com.company.fas.mcp.application.ApplicationConfig;
+import com.fas.mcp.application.ApplicationConfig;
 import io.modelcontextprotocol.json.McpJsonDefaults;
 import io.modelcontextprotocol.json.McpJsonMapper;
 import io.modelcontextprotocol.server.McpServer;

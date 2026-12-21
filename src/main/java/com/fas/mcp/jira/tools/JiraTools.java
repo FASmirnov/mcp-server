@@ -1,8 +1,8 @@
-package com.company.fas.mcp.jira.tools;
+package com.fas.mcp.jira.tools;
 
-import com.company.fas.mcp.jira.JiraClient;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.jira.JiraClient;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.mcp.McpTool;
 
 import java.util.List;
 

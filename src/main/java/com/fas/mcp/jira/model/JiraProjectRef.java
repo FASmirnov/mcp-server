@@ -1,4 +1,4 @@
-package com.company.fas.mcp.jira.model;
+package com.fas.mcp.jira.model;
 
 /**
  * Jira project reference.

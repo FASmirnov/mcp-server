@@ -1,13 +1,13 @@
-package com.company.fas.mcp.gitlab;
+package com.fas.mcp.gitlab;
 
-import com.company.fas.mcp.common.auth.AuthProvider;
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.common.exception.AtlassianService;
-import com.company.fas.mcp.common.http.HttpClientFactory;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.common.model.PageResult;
-import com.company.fas.mcp.testutil.MockAtlassianServer;
-import com.company.fas.mcp.testutil.TestSupport;
+import com.fas.mcp.common.auth.AuthProvider;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.exception.AtlassianService;
+import com.fas.mcp.common.http.HttpClientFactory;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.model.PageResult;
+import com.fas.mcp.testutil.MockAtlassianServer;
+import com.fas.mcp.testutil.TestSupport;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

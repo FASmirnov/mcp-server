@@ -1,4 +1,4 @@
-package com.company.fas.mcp.mcp;
+package com.fas.mcp.mcp;
 
 import org.junit.jupiter.api.Test;
 
@@ -14,16 +14,16 @@ class ToolArgumentsTest {
     @Test
     void requiresString() {
         ToolArguments args = ToolArguments.of(Map.of());
-        var exception = assertThrows(com.company.fas.mcp.common.exception.FasMcpException.class,
+        var exception = assertThrows(com.fas.mcp.common.exception.FasMcpException.class,
                 () -> args.requireString("jql"));
-        assertEquals(com.company.fas.mcp.common.exception.ErrorCode.INVALID_ARGUMENTS, exception.errorCode());
+        assertEquals(com.fas.mcp.common.exception.ErrorCode.INVALID_ARGUMENTS, exception.errorCode());
         assertTrue(exception.getMessage().contains("jql"));
     }
 
     @Test
     void rejectsBlankRequiredString() {
         ToolArguments args = ToolArguments.of(Map.of("jql", "   "));
-        assertThrows(com.company.fas.mcp.common.exception.FasMcpException.class,
+        assertThrows(com.fas.mcp.common.exception.FasMcpException.class,
                 () -> args.requireString("jql"));
     }
 
@@ -44,7 +44,7 @@ class ToolArgumentsTest {
     @Test
     void rejectsInvalidNumbers() {
         ToolArguments args = ToolArguments.of(Map.of("start", "abc"));
-        assertThrows(com.company.fas.mcp.common.exception.FasMcpException.class,
+        assertThrows(com.fas.mcp.common.exception.FasMcpException.class,
                 () -> args.optionalInt("start", 0, 0, 100));
     }
 
@@ -64,7 +64,7 @@ class ToolArgumentsTest {
 
     @Test
     void rejectsInvalidListValues() {
-        assertThrows(com.company.fas.mcp.common.exception.FasMcpException.class,
+        assertThrows(com.fas.mcp.common.exception.FasMcpException.class,
                 () -> ToolArguments.of(Map.of("f", List.of(1, 2))).optionalStringList("f"));
     }
 

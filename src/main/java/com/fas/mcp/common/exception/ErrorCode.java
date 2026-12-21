@@ -1,4 +1,4 @@
-package com.company.fas.mcp.common.exception;
+package com.fas.mcp.common.exception;
 
 /**
  * Stable machine-readable error codes returned to MCP clients.

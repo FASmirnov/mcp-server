@@ -1,8 +1,8 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.mcp.McpTool;
 
 import java.util.List;
 

@@ -1,6 +1,6 @@
-package com.company.fas.mcp.desktop;
+package com.fas.mcp.desktop;
 
-import com.company.fas.mcp.connector.ConnectorDescriptor;
+import com.fas.mcp.connector.ConnectorDescriptor;
 import javafx.collections.FXCollections;
 import javafx.geometry.Insets;
 import javafx.scene.control.ButtonType;

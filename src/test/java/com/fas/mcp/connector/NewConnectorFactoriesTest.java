@@ -1,14 +1,14 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.bitbucket.connector.BitbucketConnectorFactory;
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.gitlab.connector.GitlabConnectorFactory;
-import com.company.fas.mcp.jira.connector.JiraConnectorFactory;
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.common.http.ProxySettings;
-import com.company.fas.mcp.common.http.SslSettings;
-import com.company.fas.mcp.config.ConfigException;
-import com.company.fas.mcp.config.Limits;
+import com.fas.mcp.bitbucket.connector.BitbucketConnectorFactory;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.gitlab.connector.GitlabConnectorFactory;
+import com.fas.mcp.jira.connector.JiraConnectorFactory;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.common.http.ProxySettings;
+import com.fas.mcp.common.http.SslSettings;
+import com.fas.mcp.config.ConfigException;
+import com.fas.mcp.config.Limits;
 import org.junit.jupiter.api.Test;
 
 import java.net.URI;
@@ -119,7 +119,7 @@ class NewConnectorFactoriesTest {
     /** Indirection so the test does not depend on the desktop package being on the classpath twice. */
     private static final class DesktopConnectorsProbe {
         static List<String> ids() {
-            return com.company.fas.mcp.desktop.DesktopConnectors.factories().stream()
+            return com.fas.mcp.desktop.DesktopConnectors.factories().stream()
                     .map(ConnectorFactory::descriptor)
                     .map(ConnectorDescriptor::id)
                     .toList();

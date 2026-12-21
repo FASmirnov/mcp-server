@@ -1,8 +1,8 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.common.util.DurationParser;
-import com.company.fas.mcp.common.util.Json;
-import com.company.fas.mcp.config.ConfigException;
+import com.fas.mcp.common.util.DurationParser;
+import com.fas.mcp.common.util.Json;
+import com.fas.mcp.config.ConfigException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
 import java.io.IOException;

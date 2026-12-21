@@ -1,7 +1,7 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.common.util.SecretMasker;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.util.SecretMasker;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -19,7 +19,7 @@ import java.util.concurrent.TimeUnit;
  */
 final class MacKeychainCredentialStore implements CredentialStore {
 
-    private static final String SERVICE = "com.company.fas.mcp.connector";
+    private static final String SERVICE = "com.fas.mcp.connector";
     private static final Duration TIMEOUT = Duration.ofSeconds(10);
 
     @Override

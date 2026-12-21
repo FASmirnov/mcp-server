@@ -1,6 +1,6 @@
-package com.company.fas.mcp.confluence;
+package com.fas.mcp.confluence;
 
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
 
 /**
  * Central place for Confluence Data Center REST endpoints.

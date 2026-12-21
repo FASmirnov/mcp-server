@@ -1,7 +1,7 @@
-package com.company.fas.mcp.confluence;
+package com.fas.mcp.confluence;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

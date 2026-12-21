@@ -1,12 +1,12 @@
-package com.company.fas.mcp.bitbucket.cloud;
+package com.fas.mcp.bitbucket.cloud;
 
-import com.company.fas.mcp.bitbucket.BitbucketApi;
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.http.HttpResult;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.common.model.PageResult;
-import com.company.fas.mcp.common.util.Json;
+import com.fas.mcp.bitbucket.BitbucketApi;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.http.HttpResult;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.model.PageResult;
+import com.fas.mcp.common.util.Json;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.JsonNode;
 

@@ -1,4 +1,4 @@
-package com.company.fas.mcp.confluence.model;
+package com.fas.mcp.confluence.model;
 
 /**
  * Child page with its nesting level.

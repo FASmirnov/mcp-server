@@ -1,11 +1,11 @@
-package com.company.fas.mcp.confluence.connector;
+package com.fas.mcp.confluence.connector;
 
-import com.company.fas.mcp.connector.ConnectorRuntime;
-import com.company.fas.mcp.connector.ConnectorInstance;
+import com.fas.mcp.connector.ConnectorRuntime;
+import com.fas.mcp.connector.ConnectorInstance;
 
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.confluence.ConfluenceClient;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.confluence.ConfluenceClient;
+import com.fas.mcp.mcp.McpTool;
 
 import java.util.List;
 

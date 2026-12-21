@@ -1,10 +1,10 @@
-package com.company.fas.mcp.jira.tools;
+package com.fas.mcp.jira.tools;
 
-import com.company.fas.mcp.jira.JiraClient;
-import com.company.fas.mcp.jira.model.JiraIssueDetails;
-import com.company.fas.mcp.mcp.McpTool;
-import com.company.fas.mcp.mcp.ToolArguments;
-import com.company.fas.mcp.mcp.ToolSchema;
+import com.fas.mcp.jira.JiraClient;
+import com.fas.mcp.jira.model.JiraIssueDetails;
+import com.fas.mcp.mcp.McpTool;
+import com.fas.mcp.mcp.ToolArguments;
+import com.fas.mcp.mcp.ToolSchema;
 
 import java.util.LinkedHashMap;
 import java.util.List;

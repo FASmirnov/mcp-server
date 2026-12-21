@@ -1,4 +1,4 @@
-package com.company.fas.mcp.common.exception;
+package com.fas.mcp.common.exception;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;

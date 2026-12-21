@@ -1,4 +1,4 @@
-package com.company.fas.mcp.desktop;
+package com.fas.mcp.desktop;
 
 import java.text.MessageFormat;
 import java.util.Locale;
@@ -15,7 +15,8 @@ import java.util.prefs.Preferences;
  */
 final class UiText {
 
-    private static final String PREF_NODE = "/com/company/fas/mcp/ui";
+    private static final String PREF_NODE = "/com/fas/mcp/ui";
+    private static final String LEGACY_PREF_NODE = "/com/company/fas/mcp/ui";
     private static final String PREF_LOCALE = "locale";
     private static final ResourceBundle.Control NO_DEFAULT_FALLBACK =
             ResourceBundle.Control.getNoFallbackControl(ResourceBundle.Control.FORMAT_PROPERTIES);
@@ -42,7 +43,11 @@ final class UiText {
     }
 
     static Choice preference() {
-        return Choice.fromTag(Preferences.userRoot().node(PREF_NODE).get(PREF_LOCALE, "system"));
+        String tag = Preferences.userRoot().node(PREF_NODE).get(PREF_LOCALE, null);
+        if (tag == null) {
+            tag = Preferences.userRoot().node(LEGACY_PREF_NODE).get(PREF_LOCALE, "system");
+        }
+        return Choice.fromTag(tag);
     }
 
     static void setPreference(Choice choice) {

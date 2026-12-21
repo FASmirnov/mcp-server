@@ -1,4 +1,4 @@
-package com.company.fas.mcp.confluence.model;
+package com.fas.mcp.confluence.model;
 
 /**
  * Page item returned by {@code search_pages}.

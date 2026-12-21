@@ -1,4 +1,4 @@
-package com.company.fas.mcp.config;
+package com.fas.mcp.config;
 
 import com.fasterxml.jackson.databind.PropertyNamingStrategies;
 import com.fasterxml.jackson.databind.annotation.JsonNaming;

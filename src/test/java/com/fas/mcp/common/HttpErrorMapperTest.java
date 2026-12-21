@@ -1,10 +1,10 @@
-package com.company.fas.mcp.common;
+package com.fas.mcp.common;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.AtlassianService;
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.exception.HttpErrorMapper;
-import com.company.fas.mcp.common.exception.RetryAfterParser;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.AtlassianService;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.exception.HttpErrorMapper;
+import com.fas.mcp.common.exception.RetryAfterParser;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

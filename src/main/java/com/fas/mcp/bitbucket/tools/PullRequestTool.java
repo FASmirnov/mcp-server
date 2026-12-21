@@ -1,9 +1,9 @@
-package com.company.fas.mcp.bitbucket.tools;
+package com.fas.mcp.bitbucket.tools;
 
-import com.company.fas.mcp.bitbucket.BitbucketApi;
-import com.company.fas.mcp.mcp.McpTool;
-import com.company.fas.mcp.mcp.ToolArguments;
-import com.company.fas.mcp.mcp.ToolSchema;
+import com.fas.mcp.bitbucket.BitbucketApi;
+import com.fas.mcp.mcp.McpTool;
+import com.fas.mcp.mcp.ToolArguments;
+import com.fas.mcp.mcp.ToolSchema;
 
 import java.util.Map;
 
@@ -45,8 +45,8 @@ public final class PullRequestTool implements McpTool {
         String repoSlug = args.requireString("repo_slug");
         int id = args.optionalInt("id", -1, 1, Integer.MAX_VALUE);
         if (id < 0) {
-            throw new com.company.fas.mcp.common.exception.FasMcpException(
-                    com.company.fas.mcp.common.exception.ErrorCode.INVALID_ARGUMENTS,
+            throw new com.fas.mcp.common.exception.FasMcpException(
+                    com.fas.mcp.common.exception.ErrorCode.INVALID_ARGUMENTS,
                     "Параметр 'id' обязателен.");
         }
         return client.pullRequest(projectKey, repoSlug, id);

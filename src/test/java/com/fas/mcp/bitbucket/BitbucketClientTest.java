@@ -1,11 +1,11 @@
-package com.company.fas.mcp.bitbucket;
+package com.fas.mcp.bitbucket;
 
-import com.company.fas.mcp.common.exception.AtlassianService;
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.model.PageResult;
-import com.company.fas.mcp.testutil.MockAtlassianServer;
-import com.company.fas.mcp.testutil.TestSupport;
+import com.fas.mcp.common.exception.AtlassianService;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.model.PageResult;
+import com.fas.mcp.testutil.MockAtlassianServer;
+import com.fas.mcp.testutil.TestSupport;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

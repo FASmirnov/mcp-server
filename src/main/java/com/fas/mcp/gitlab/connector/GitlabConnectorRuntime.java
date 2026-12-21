@@ -1,14 +1,14 @@
-package com.company.fas.mcp.gitlab.connector;
+package com.fas.mcp.gitlab.connector;
 
-import com.company.fas.mcp.connector.ConnectorRuntime;
-import com.company.fas.mcp.connector.ConnectorInstance;
+import com.fas.mcp.connector.ConnectorRuntime;
+import com.fas.mcp.connector.ConnectorInstance;
 
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.http.HttpResult;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.common.util.Json;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.http.HttpResult;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.util.Json;
+import com.fas.mcp.mcp.McpTool;
 import com.fasterxml.jackson.databind.JsonNode;
 
 import java.util.List;

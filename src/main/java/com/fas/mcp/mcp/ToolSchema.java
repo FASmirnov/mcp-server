@@ -1,4 +1,4 @@
-package com.company.fas.mcp.mcp;
+package com.fas.mcp.mcp;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;

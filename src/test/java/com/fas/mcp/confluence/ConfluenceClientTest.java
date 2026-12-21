@@ -1,16 +1,16 @@
-package com.company.fas.mcp.confluence;
+package com.fas.mcp.confluence;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.common.model.PageResult;
-import com.company.fas.mcp.confluence.model.ConfluenceChildPage;
-import com.company.fas.mcp.confluence.model.ConfluenceComment;
-import com.company.fas.mcp.confluence.model.ConfluencePage;
-import com.company.fas.mcp.confluence.model.ConfluencePageSummary;
-import com.company.fas.mcp.confluence.model.ConfluenceSpace;
-import com.company.fas.mcp.testutil.MockAtlassianServer;
-import com.company.fas.mcp.testutil.TestSupport;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.model.PageResult;
+import com.fas.mcp.confluence.model.ConfluenceChildPage;
+import com.fas.mcp.confluence.model.ConfluenceComment;
+import com.fas.mcp.confluence.model.ConfluencePage;
+import com.fas.mcp.confluence.model.ConfluencePageSummary;
+import com.fas.mcp.confluence.model.ConfluenceSpace;
+import com.fas.mcp.testutil.MockAtlassianServer;
+import com.fas.mcp.testutil.TestSupport;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -32,7 +32,7 @@ class ConfluenceClientTest {
     void setUp() throws Exception {
         server = new MockAtlassianServer();
         ReadOnlyHttpClient httpClient = TestSupport.httpClient(server.baseUrl(),
-                com.company.fas.mcp.common.exception.AtlassianService.CONFLUENCE);
+                com.fas.mcp.common.exception.AtlassianService.CONFLUENCE);
         client = new ConfluenceClient(httpClient, new ConfluenceEndpoints("v1"), TestSupport.defaultLimits());
     }
 
@@ -139,9 +139,9 @@ class ConfluenceClientTest {
 
         ConfluenceClient smallLimitsClient = new ConfluenceClient(
                 TestSupport.httpClient(server.baseUrl(),
-                        com.company.fas.mcp.common.exception.AtlassianService.CONFLUENCE),
+                        com.fas.mcp.common.exception.AtlassianService.CONFLUENCE),
                 new ConfluenceEndpoints("v1"),
-                new com.company.fas.mcp.config.Limits(50, 200, 10 * 1024 * 1024, 100, 3, 200, 0,
+                new com.fas.mcp.config.Limits(50, 200, 10 * 1024 * 1024, 100, 3, 200, 0,
                         java.time.Duration.ofSeconds(1)));
 
         ConfluencePage page = smallLimitsClient.getPage("1", false, false);

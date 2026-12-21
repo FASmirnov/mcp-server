@@ -1,6 +1,6 @@
-package com.company.fas.mcp.bitbucket.cloud;
+package com.fas.mcp.bitbucket.cloud;
 
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
 
 /**
  * Bitbucket Cloud REST API endpoints ({@code /2.0}, always on {@code api.bitbucket.org}

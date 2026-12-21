@@ -167,7 +167,7 @@ run_jpackage() {
     --name "FAS-Mcp" \
     --input "$SCRIPT_DIR/target" \
     --main-jar fas-mcp-0.1.0-all.jar \
-    --main-class com.company.fas.mcp.application.Application \
+    --main-class com.fas.mcp.application.Application \
     --dest "$jdest" \
     --java-options "-Dfile.encoding=UTF-8" \
     --java-options "-Dfas.mcp.ui=true" \

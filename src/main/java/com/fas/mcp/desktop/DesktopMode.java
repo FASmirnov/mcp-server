@@ -1,4 +1,4 @@
-package com.company.fas.mcp.desktop;
+package com.fas.mcp.desktop;
 
 import java.util.Arrays;
 import java.util.Locale;

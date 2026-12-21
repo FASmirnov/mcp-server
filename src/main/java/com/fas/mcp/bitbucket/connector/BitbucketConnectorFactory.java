@@ -1,26 +1,26 @@
-package com.company.fas.mcp.bitbucket.connector;
+package com.fas.mcp.bitbucket.connector;
 
-import com.company.fas.mcp.connector.ConnectorFactory;
-import com.company.fas.mcp.connector.ConnectorRuntime;
-import com.company.fas.mcp.connector.ConnectorInstance;
-import com.company.fas.mcp.connector.ConnectorValidation;
-import com.company.fas.mcp.connector.AuthMethod;
-import com.company.fas.mcp.connector.CredentialMaterial;
-import com.company.fas.mcp.connector.ConnectorDescriptor;
+import com.fas.mcp.connector.ConnectorFactory;
+import com.fas.mcp.connector.ConnectorRuntime;
+import com.fas.mcp.connector.ConnectorInstance;
+import com.fas.mcp.connector.ConnectorValidation;
+import com.fas.mcp.connector.AuthMethod;
+import com.fas.mcp.connector.CredentialMaterial;
+import com.fas.mcp.connector.ConnectorDescriptor;
 
-import com.company.fas.mcp.bitbucket.BitbucketApi;
-import com.company.fas.mcp.bitbucket.BitbucketClient;
-import com.company.fas.mcp.bitbucket.tools.BitbucketTools;
-import com.company.fas.mcp.bitbucket.cloud.BitbucketCloudClient;
-import com.company.fas.mcp.common.exception.AtlassianService;
-import com.company.fas.mcp.common.http.HttpClientFactory;
-import com.company.fas.mcp.common.http.HttpResult;
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.common.util.Json;
-import com.company.fas.mcp.config.ConfigException;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.bitbucket.BitbucketApi;
+import com.fas.mcp.bitbucket.BitbucketClient;
+import com.fas.mcp.bitbucket.tools.BitbucketTools;
+import com.fas.mcp.bitbucket.cloud.BitbucketCloudClient;
+import com.fas.mcp.common.exception.AtlassianService;
+import com.fas.mcp.common.http.HttpClientFactory;
+import com.fas.mcp.common.http.HttpResult;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.util.Json;
+import com.fas.mcp.config.ConfigException;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.mcp.McpTool;
 import com.fasterxml.jackson.databind.JsonNode;
 
 import java.time.Duration;

@@ -1,7 +1,7 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.common.util.SecretMasker;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.util.SecretMasker;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -20,16 +20,24 @@ import java.util.prefs.Preferences;
 public final class PreferencesCredentialStore implements CredentialStore {
 
     private static final Logger log = LoggerFactory.getLogger(PreferencesCredentialStore.class);
-    private static final String NODE_PATH = "/com/company/fas/mcp/credentials";
+    private static final String NODE_PATH = "/com/fas/mcp/credentials";
+    private static final String LEGACY_NODE_PATH = "/com/company/fas/mcp/credentials";
 
     private final Preferences preferences;
+    private final Preferences legacyPreferences;
 
     public PreferencesCredentialStore() {
-        this(Preferences.userRoot().node(NODE_PATH));
+        this(Preferences.userRoot().node(NODE_PATH),
+                Preferences.userRoot().node(LEGACY_NODE_PATH));
     }
 
     PreferencesCredentialStore(Preferences preferences) {
+        this(preferences, null);
+    }
+
+    private PreferencesCredentialStore(Preferences preferences, Preferences legacyPreferences) {
         this.preferences = preferences;
+        this.legacyPreferences = legacyPreferences;
     }
 
     @Override
@@ -38,6 +46,9 @@ public final class PreferencesCredentialStore implements CredentialStore {
             throw new IllegalArgumentException("secretRef and secret must not be blank");
         }
         preferences.put(key(secretRef), secret.reveal());
+        if (legacyPreferences != null) {
+            legacyPreferences.remove(key(secretRef));
+        }
         SecretMasker.register(secret.reveal());
         flush();
     }
@@ -47,7 +58,11 @@ public final class PreferencesCredentialStore implements CredentialStore {
         if (secretRef == null || secretRef.isBlank()) {
             return Optional.empty();
         }
-        String value = preferences.get(key(secretRef), null);
+        String key = key(secretRef);
+        String value = preferences.get(key, null);
+        if (value == null && legacyPreferences != null) {
+            value = legacyPreferences.get(key, null);
+        }
         if (value == null || value.isBlank()) {
             return Optional.empty();
         }
@@ -59,7 +74,11 @@ public final class PreferencesCredentialStore implements CredentialStore {
         if (secretRef == null || secretRef.isBlank()) {
             return;
         }
-        preferences.remove(key(secretRef));
+        String key = key(secretRef);
+        preferences.remove(key);
+        if (legacyPreferences != null) {
+            legacyPreferences.remove(key);
+        }
         flush();
     }
 

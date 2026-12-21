@@ -1,8 +1,8 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.common.auth.AuthProvider;
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.config.ConfigException;
+import com.fas.mcp.common.auth.AuthProvider;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.config.ConfigException;
 
 import java.net.URI;
 import java.time.Duration;

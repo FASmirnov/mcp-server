@@ -1,8 +1,8 @@
-package com.company.fas.mcp.confluence.connector;
+package com.fas.mcp.confluence.connector;
 
-import com.company.fas.mcp.connector.AuthMethod;
-import com.company.fas.mcp.connector.ConnectorInstance;
-import com.company.fas.mcp.config.ConfigException;
+import com.fas.mcp.connector.AuthMethod;
+import com.fas.mcp.connector.ConnectorInstance;
+import com.fas.mcp.config.ConfigException;
 import org.junit.jupiter.api.Test;
 
 import java.net.URI;

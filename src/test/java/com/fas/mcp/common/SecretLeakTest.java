@@ -1,17 +1,17 @@
-package com.company.fas.mcp.common;
+package com.fas.mcp.common;
 
 import ch.qos.logback.classic.Logger;
 import ch.qos.logback.classic.PatternLayout;
 import ch.qos.logback.classic.spi.ILoggingEvent;
 import ch.qos.logback.core.read.ListAppender;
-import com.company.fas.mcp.application.ApplicationConfig;
-import com.company.fas.mcp.common.util.SecretMasker;
-import com.company.fas.mcp.config.ConfigLoader;
-import com.company.fas.mcp.config.ConfigValidator;
-import com.company.fas.mcp.config.ResolvedConfig;
-import com.company.fas.mcp.mcp.McpTool;
-import com.company.fas.mcp.testutil.MockAtlassianServer;
-import com.company.fas.mcp.testutil.TestSupport;
+import com.fas.mcp.application.ApplicationConfig;
+import com.fas.mcp.common.util.SecretMasker;
+import com.fas.mcp.config.ConfigLoader;
+import com.fas.mcp.config.ConfigValidator;
+import com.fas.mcp.config.ResolvedConfig;
+import com.fas.mcp.mcp.McpTool;
+import com.fas.mcp.testutil.MockAtlassianServer;
+import com.fas.mcp.testutil.TestSupport;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -82,7 +82,7 @@ class SecretLeakTest {
         ApplicationConfig applicationConfig = config();
 
         McpTool tool = applicationConfig.toolRegistry().find("search_issues");
-        var exception = assertThrows(com.company.fas.mcp.common.exception.FasMcpException.class,
+        var exception = assertThrows(com.fas.mcp.common.exception.FasMcpException.class,
                 () -> tool.call(Map.of("jql", "project = DEMO")));
 
         assertFalse(exception.getMessage().contains(PAT), exception.getMessage());

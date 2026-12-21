@@ -1,4 +1,4 @@
-package com.company.fas.mcp.common.model;
+package com.fas.mcp.common.model;
 
 import java.util.List;
 

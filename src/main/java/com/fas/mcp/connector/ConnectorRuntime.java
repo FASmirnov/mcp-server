@@ -1,6 +1,6 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.mcp.McpTool;
 
 import java.util.List;
 

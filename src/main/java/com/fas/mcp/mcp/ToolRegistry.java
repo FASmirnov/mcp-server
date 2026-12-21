@@ -1,7 +1,7 @@
-package com.company.fas.mcp.mcp;
+package com.fas.mcp.mcp;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.util.Json;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.util.Json;
 import com.fasterxml.jackson.core.type.TypeReference;
 import io.modelcontextprotocol.server.McpServerFeatures;
 import io.modelcontextprotocol.spec.McpSchema;

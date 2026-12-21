@@ -17,7 +17,7 @@ mvn test              # только тесты
 ## Структура пакетов
 
 ```
-com.company.fas.mcp
+com.fas.mcp
 ├── application/    # main, --config/--desktop, STDIO lifecycle
 ├── common/         # http (ReadOnlyHttpClient), auth, exception, model, util — общий слой
 ├── config/         # YAML-конфиг (application.yml), валидация, Limits

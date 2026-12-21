@@ -1,6 +1,6 @@
-package com.company.fas.mcp.application;
+package com.fas.mcp.application;
 
-import com.company.fas.mcp.config.ConfigException;
+import com.fas.mcp.config.ConfigException;
 import org.junit.jupiter.api.Test;
 
 import java.nio.file.Path;

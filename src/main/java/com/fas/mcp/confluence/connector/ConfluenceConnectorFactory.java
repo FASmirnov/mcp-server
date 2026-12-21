@@ -1,25 +1,25 @@
-package com.company.fas.mcp.confluence.connector;
+package com.fas.mcp.confluence.connector;
 
-import com.company.fas.mcp.connector.ConnectorFactory;
-import com.company.fas.mcp.connector.ConnectorRuntime;
-import com.company.fas.mcp.connector.ConnectorInstance;
-import com.company.fas.mcp.connector.ConnectorValidation;
-import com.company.fas.mcp.connector.AuthMethod;
-import com.company.fas.mcp.connector.CredentialMaterial;
-import com.company.fas.mcp.connector.ConnectorDescriptor;
+import com.fas.mcp.connector.ConnectorFactory;
+import com.fas.mcp.connector.ConnectorRuntime;
+import com.fas.mcp.connector.ConnectorInstance;
+import com.fas.mcp.connector.ConnectorValidation;
+import com.fas.mcp.connector.AuthMethod;
+import com.fas.mcp.connector.CredentialMaterial;
+import com.fas.mcp.connector.ConnectorDescriptor;
 
-import com.company.fas.mcp.common.auth.AuthProvider;
-import com.company.fas.mcp.common.exception.AtlassianService;
-import com.company.fas.mcp.common.http.HttpClientFactory;
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.config.ConfigException;
-import com.company.fas.mcp.config.Limits;
-import com.company.fas.mcp.confluence.ConfluenceApiVersionResolver;
-import com.company.fas.mcp.confluence.ConfluenceClient;
-import com.company.fas.mcp.confluence.ConfluenceEndpoints;
-import com.company.fas.mcp.confluence.tools.ConfluenceTools;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.common.auth.AuthProvider;
+import com.fas.mcp.common.exception.AtlassianService;
+import com.fas.mcp.common.http.HttpClientFactory;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.config.ConfigException;
+import com.fas.mcp.config.Limits;
+import com.fas.mcp.confluence.ConfluenceApiVersionResolver;
+import com.fas.mcp.confluence.ConfluenceClient;
+import com.fas.mcp.confluence.ConfluenceEndpoints;
+import com.fas.mcp.confluence.tools.ConfluenceTools;
+import com.fas.mcp.mcp.McpTool;
 
 import java.time.Duration;
 import java.util.List;

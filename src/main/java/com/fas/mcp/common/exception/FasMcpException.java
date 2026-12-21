@@ -1,4 +1,4 @@
-package com.company.fas.mcp.common.exception;
+package com.fas.mcp.common.exception;
 
 import java.util.Collections;
 import java.util.LinkedHashMap;

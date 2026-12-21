@@ -1,10 +1,10 @@
-package com.company.fas.mcp.bitbucket.connector;
+package com.fas.mcp.bitbucket.connector;
 
-import com.company.fas.mcp.connector.ConnectorRuntime;
-import com.company.fas.mcp.connector.ConnectorInstance;
+import com.fas.mcp.connector.ConnectorRuntime;
+import com.fas.mcp.connector.ConnectorInstance;
 
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.mcp.McpTool;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.mcp.McpTool;
 
 import java.util.List;
 import java.util.function.Supplier;

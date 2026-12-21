@@ -1,14 +1,14 @@
-package com.company.fas.mcp.testutil;
+package com.fas.mcp.testutil;
 
-import com.company.fas.mcp.common.auth.AuthProvider;
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.common.exception.AtlassianService;
-import com.company.fas.mcp.common.http.HttpClientFactory;
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.common.http.ProxySettings;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.common.http.SslSettings;
-import com.company.fas.mcp.config.Limits;
+import com.fas.mcp.common.auth.AuthProvider;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.exception.AtlassianService;
+import com.fas.mcp.common.http.HttpClientFactory;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.common.http.ProxySettings;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.common.http.SslSettings;
+import com.fas.mcp.config.Limits;
 
 import java.net.URI;
 import java.nio.charset.StandardCharsets;

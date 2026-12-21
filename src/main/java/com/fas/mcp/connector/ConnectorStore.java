@@ -1,4 +1,4 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
 /**
  * Persistent connector configuration. Secrets are stored separately in {@link CredentialStore}.

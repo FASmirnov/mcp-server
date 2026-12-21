@@ -1,11 +1,11 @@
-package com.company.fas.mcp.common.http;
+package com.fas.mcp.common.http;
 
-import com.company.fas.mcp.common.auth.AuthProvider;
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.AtlassianService;
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.exception.HttpErrorMapper;
-import com.company.fas.mcp.common.exception.RetryAfterParser;
+import com.fas.mcp.common.auth.AuthProvider;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.AtlassianService;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.exception.HttpErrorMapper;
+import com.fas.mcp.common.exception.RetryAfterParser;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

@@ -1,4 +1,4 @@
-package com.company.fas.mcp.jira.model;
+package com.fas.mcp.jira.model;
 
 /**
  * Compact reference to another issue (parent, sub-task, linked issue).

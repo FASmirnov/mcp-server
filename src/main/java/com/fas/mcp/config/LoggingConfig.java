@@ -1,4 +1,4 @@
-package com.company.fas.mcp.config;
+package com.fas.mcp.config;
 
 /**
  * Logging settings applied at startup.

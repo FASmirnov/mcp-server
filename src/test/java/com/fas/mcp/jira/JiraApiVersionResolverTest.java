@@ -1,10 +1,10 @@
-package com.company.fas.mcp.jira;
+package com.fas.mcp.jira;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.exception.ErrorCode;
-import com.company.fas.mcp.common.http.ReadOnlyHttpClient;
-import com.company.fas.mcp.testutil.MockAtlassianServer;
-import com.company.fas.mcp.testutil.TestSupport;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.exception.ErrorCode;
+import com.fas.mcp.common.http.ReadOnlyHttpClient;
+import com.fas.mcp.testutil.MockAtlassianServer;
+import com.fas.mcp.testutil.TestSupport;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -28,7 +28,7 @@ class JiraApiVersionResolverTest {
 
     private JiraApiVersionResolver resolver(String configured) {
         ReadOnlyHttpClient httpClient = TestSupport.httpClient(server.baseUrl(),
-                com.company.fas.mcp.common.exception.AtlassianService.JIRA);
+                com.fas.mcp.common.exception.AtlassianService.JIRA);
         return new JiraApiVersionResolver(httpClient, configured);
     }
 

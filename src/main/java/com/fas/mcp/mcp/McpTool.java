@@ -1,4 +1,4 @@
-package com.company.fas.mcp.mcp;
+package com.fas.mcp.mcp;
 
 import java.util.Map;
 
@@ -29,7 +29,7 @@ public interface McpTool {
      *
      * @param arguments validated-free raw arguments from the MCP client
      * @return JSON-serializable result object (must be an object, not an array)
-     * @throws com.company.fas.mcp.common.exception.FasMcpException with an agent-friendly message
+     * @throws com.fas.mcp.common.exception.FasMcpException with an agent-friendly message
      */
     Object call(Map<String, Object> arguments);
 }

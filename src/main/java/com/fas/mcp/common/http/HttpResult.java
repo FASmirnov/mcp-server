@@ -1,4 +1,4 @@
-package com.company.fas.mcp.common.http;
+package com.fas.mcp.common.http;
 
 import java.net.http.HttpHeaders;
 import java.nio.charset.StandardCharsets;

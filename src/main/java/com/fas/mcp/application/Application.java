@@ -1,17 +1,17 @@
-package com.company.fas.mcp.application;
+package com.fas.mcp.application;
 
-import com.company.fas.mcp.common.exception.FasMcpException;
-import com.company.fas.mcp.common.util.SecretMasker;
-import com.company.fas.mcp.config.ConfigException;
-import com.company.fas.mcp.config.ConfigLoader;
-import com.company.fas.mcp.config.ConfigValidator;
-import com.company.fas.mcp.config.ResolvedConfig;
-import com.company.fas.mcp.connector.ConnectorManager;
-import com.company.fas.mcp.desktop.DesktopConnectors;
-import com.company.fas.mcp.mcp.McpServerFactory;
-import com.company.fas.mcp.mcp.McpTool;
-import com.company.fas.mcp.desktop.DesktopApplication;
-import com.company.fas.mcp.desktop.DesktopMode;
+import com.fas.mcp.common.exception.FasMcpException;
+import com.fas.mcp.common.util.SecretMasker;
+import com.fas.mcp.config.ConfigException;
+import com.fas.mcp.config.ConfigLoader;
+import com.fas.mcp.config.ConfigValidator;
+import com.fas.mcp.config.ResolvedConfig;
+import com.fas.mcp.connector.ConnectorManager;
+import com.fas.mcp.desktop.DesktopConnectors;
+import com.fas.mcp.mcp.McpServerFactory;
+import com.fas.mcp.mcp.McpTool;
+import com.fas.mcp.desktop.DesktopApplication;
+import com.fas.mcp.desktop.DesktopMode;
 import io.modelcontextprotocol.server.McpSyncServer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -102,9 +102,9 @@ public final class Application {
 
         ConnectorManager desktopManager = registerDesktopConnectors(config, applicationConfig, desktopConfigError);
 
-        com.company.fas.mcp.mcp.McpServerFactory.Handle handle;
+        com.fas.mcp.mcp.McpServerFactory.Handle handle;
         try {
-            handle = com.company.fas.mcp.mcp.McpServerFactory.create(applicationConfig);
+            handle = com.fas.mcp.mcp.McpServerFactory.create(applicationConfig);
         } catch (RuntimeException e) {
             log.error("Не удалось запустить MCP-сервер", e);
             return 4;
@@ -214,7 +214,7 @@ public final class Application {
         private LoggingSupport() {
         }
 
-        static void configure(com.company.fas.mcp.config.LoggingConfig logging) {
+        static void configure(com.fas.mcp.config.LoggingConfig logging) {
             if (!(org.slf4j.LoggerFactory.getILoggerFactory() instanceof ch.qos.logback.classic.LoggerContext context)) {
                 return;
             }

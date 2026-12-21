@@ -1,12 +1,12 @@
-package com.company.fas.mcp.config;
+package com.fas.mcp.config;
 
-import com.company.fas.mcp.common.auth.SecretString;
-import com.company.fas.mcp.common.http.HttpSettings;
-import com.company.fas.mcp.common.http.ProxySettings;
-import com.company.fas.mcp.common.http.SslSettings;
-import com.company.fas.mcp.common.util.DurationParser;
-import com.company.fas.mcp.confluence.ConfluenceConfig;
-import com.company.fas.mcp.jira.JiraConfig;
+import com.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.http.HttpSettings;
+import com.fas.mcp.common.http.ProxySettings;
+import com.fas.mcp.common.http.SslSettings;
+import com.fas.mcp.common.util.DurationParser;
+import com.fas.mcp.confluence.ConfluenceConfig;
+import com.fas.mcp.jira.JiraConfig;
 
 import java.net.URI;
 import java.nio.file.Files;

@@ -1,4 +1,4 @@
-package com.company.fas.mcp.connector;
+package com.fas.mcp.connector;
 
 import java.net.URI;
 import java.time.Duration;

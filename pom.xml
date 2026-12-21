@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.company.fas</groupId>
+    <groupId>com.fas</groupId>
     <artifactId>fas-mcp</artifactId>
     <version>0.1.0</version>
     <packaging>jar</packaging>
@@ -26,7 +26,7 @@
         <junit.version>5.14.5</junit.version>
         <mockito.version>5.25.0</mockito.version>
 
-        <main.class>com.company.fas.mcp.application.Application</main.class>
+        <main.class>com.fas.mcp.application.Application</main.class>
     </properties>
 
     <dependencyManagement>

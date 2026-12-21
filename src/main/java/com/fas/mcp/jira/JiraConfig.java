@@ -1,6 +1,6 @@
-package com.company.fas.mcp.jira;
+package com.fas.mcp.jira;
 
-import com.company.fas.mcp.common.auth.SecretString;
+import com.fas.mcp.common.auth.SecretString;
 
 import java.net.URI;
 import java.time.Duration;
