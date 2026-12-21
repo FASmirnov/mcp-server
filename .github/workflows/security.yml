@@ -11,18 +11,14 @@ on:
 jobs:
   dependency-scan:
     name: OSV-Scanner dependency scan
-    runs-on: ubuntu-latest
+    # google/osv-scanner-action is a reusable workflow, not a runnable action:
+    # its root action.yml has no `runs:` section.
     permissions:
-      contents: read
+      actions: read
       security-events: write
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Run OSV-Scanner
-        uses: google/osv-scanner-action@v2.3.8
-        with:
-          scan-args: |-
-            --recursive
-            --skip-git
-            .
-          upload-sarif: true
+      contents: read
+    uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@v2.8.0
+    with:
+      scan-args: |-
+        -r
+        ./
