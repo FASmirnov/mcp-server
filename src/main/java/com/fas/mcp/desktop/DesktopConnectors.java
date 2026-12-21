@@ -47,7 +47,7 @@ public final class DesktopConnectors {
     }
 
     public static ConnectorManager createManager() {
-        return createManager(defaultHttpSettings(), defaultLimits(), "fas-mcp/0.1.0");
+        return createManager(defaultHttpSettings(), defaultLimits(), "fas-mcp/1.0.0");
     }
 
     public static ConnectorManager createManager(ConnectorStore store, CredentialStore credentials,

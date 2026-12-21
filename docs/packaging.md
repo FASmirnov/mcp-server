@@ -2,7 +2,7 @@
 
 Проект собирается в три уровня:
 
-1. `target/fas-mcp-0.1.0-all.jar` — shaded jar, нужен Java 21+.
+1. `target/fas-mcp-1.0.0-all.jar` — shaded jar, нужен Java 21+.
 2. `dist/` app-image — self-contained каталог с bundled JRE (`--native`).
 3. `dist/installers/` — установщики ОС (`--installer` / `-Installer`).
 
@@ -20,7 +20,12 @@ macOS — dmg+pkg, Windows — msi+exe (WiX/Inno Setup ставятся чере
 ./build.sh --installer
 ```
 
-Результат: `dist/installers/FAS-Mcp-1.0.0.dmg` и `FAS-Mcp-1.0.0.pkg` (jpackage требует app-version с первым числом ≥ 1, поэтому версия установщика отличается от версии jar `0.1.0`).
+Результат: `dist/installers/FAS-Mcp-<version>.dmg` и `FAS-Mcp-<version>.pkg`, где `<version>` — версия из `pom.xml`.
+
+> **Версионирование.** `pom.xml` — единственный источник версии: `build.sh`/`build.ps1`
+> подставляют её в имя jar, `--main-jar` и `--app-version` jpackage. Тег релиза должен
+> совпадать: pom `1.0.0` → `git tag v1.0.0`. Ограничение jpackage: первая цифра
+> app-version ≥ 1, поэтому версии `0.x` для установщиков не подходят.
 
 Дополнительно можно собрать распакованный app-image:
 
@@ -46,6 +51,19 @@ macOS — dmg+pkg, Windows — msi+exe (WiX/Inno Setup ставятся чере
 Результат: `dist\installers\*.msi` и/или `*.exe`.
 
 `msi` может потребовать WiX Toolset, `exe` — Inno Setup; если один формат недоступен, скрипт попробует другой и сообщит warning.
+
+### Релиз (GitHub Releases)
+
+Пуш тега `v*` (например `git tag v1.0.0 && git push origin v1.0.0`) запускает
+job `release` в `build.yml`: он дожидается сборки установщиков на всех ОС,
+скачивает артефакты и создаёт GitHub Release со всеми файлами
+(dmg/pkg/deb/rpm/AppImage/msi/exe + shaded jar) и auto-generated notes.
+
+Ссылки на ассеты релиза (`https://github.com/<org>/<repo>/releases/download/v1.0.0/...`)
+публичны и не требуют авторизации — их можно раздавать пользователям.
+Artifacts рана (`installers-<os>`) тоже доступны со страницы Actions, но
+хранятся ограниченное время (по умолчанию 90 дней) и для приватного репозитория
+требуют логина.
 
 ## Подпись и распространение
 

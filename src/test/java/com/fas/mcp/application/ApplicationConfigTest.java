@@ -65,7 +65,7 @@ class ApplicationConfigTest {
         Files.writeString(file, """
                 server:
                   name: fas-mcp
-                  version: 0.1.0
+                  version: 1.0.0
                 jira:
                   enabled: %s
                   base-url: %s
@@ -234,7 +234,7 @@ class ApplicationConfigTest {
                 + (applicationConfig.config().confluence().isPresent() ? 1 : 0);
         assertEquals(2, enabledModules);
         assertEquals("fas-mcp", applicationConfig.serverName());
-        assertEquals("0.1.0", applicationConfig.serverVersion());
+        assertEquals("1.0.0", applicationConfig.serverVersion());
     }
 
     @Test

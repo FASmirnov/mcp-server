@@ -37,7 +37,7 @@ class GitlabClientTest {
                 AuthProvider.tokenHeader("PRIVATE-TOKEN", SecretString.of(TestSupport.TEST_TOKEN)),
                 AtlassianService.GITLAB,
                 TestSupport.fastSettings(),
-                "fas-mcp-test/0.1.0");
+                "fas-mcp-test/1.0.0");
         client = new GitlabClient(http);
     }
 

@@ -107,6 +107,15 @@ if [[ -z "$MVN" ]]; then
 fi
 echo "Using Maven: $MVN"
 
+# Single source of truth for the release version: pom.xml.
+# The git tag for a release must be v<VERSION> (e.g. pom 1.0.0 -> tag v1.0.0).
+VERSION="$(sed -n 's:.*<version>\(.*\)</version>.*:\1:p' "$SCRIPT_DIR/pom.xml" | head -n 1)"
+if [[ -z "$VERSION" ]]; then
+  echo "ERROR: cannot determine project version from pom.xml" >&2
+  exit 1
+fi
+echo "Project version: $VERSION"
+
 # ---------------------------------------------------------------------------
 # Build
 # ---------------------------------------------------------------------------
@@ -116,7 +125,7 @@ else
   "$MVN" -B clean package -DskipTests
 fi
 
-JAR="$SCRIPT_DIR/target/fas-mcp-0.1.0-all.jar"
+JAR="$SCRIPT_DIR/target/fas-mcp-${VERSION}-all.jar"
 if [[ ! -f "$JAR" ]]; then
   echo "ERROR: expected artifact not found: $JAR" >&2
   exit 1
@@ -127,7 +136,7 @@ echo "Build succeeded."
 echo "  Executable jar: $JAR"
 echo "  Size:           $(du -h "$JAR" | cut -f1)"
 echo
-echo "Run with: java -jar target/fas-mcp-0.1.0-all.jar"
+echo "Run with: java -jar target/fas-mcp-${VERSION}-all.jar"
 
 # ---------------------------------------------------------------------------
 # jpackage helpers.
@@ -166,14 +175,14 @@ run_jpackage() {
     --type "$jtype" \
     --name "FAS-Mcp" \
     --input "$SCRIPT_DIR/target" \
-    --main-jar fas-mcp-0.1.0-all.jar \
+    --main-jar "fas-mcp-${VERSION}-all.jar" \
     --main-class com.fas.mcp.application.Application \
     --dest "$jdest" \
     --java-options "-Dfile.encoding=UTF-8" \
     --java-options "-Dfas.mcp.ui=true" \
     --java-options "-Xmx512m" \
     --vendor "FAS" \
-    --app-version "1.0.0" \
+    --app-version "$VERSION" \
     --description "FAS-Mcp: read-only MCP server for Jira, Confluence, Bitbucket and GitLab" \
     --copyright "Copyright (c) 2026 FAS")
 

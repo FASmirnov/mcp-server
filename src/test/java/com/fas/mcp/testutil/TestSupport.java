@@ -57,7 +57,7 @@ public final class TestSupport {
                 AuthProvider.bearer(SecretString.of(token)),
                 service,
                 settings,
-                "fas-mcp-test/0.1.0");
+                "fas-mcp-test/1.0.0");
     }
 
     public static Limits defaultLimits() {

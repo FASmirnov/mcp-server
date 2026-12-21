@@ -116,6 +116,6 @@ final class McpClientConfigDialog {
                 return path.toAbsolutePath().normalize().toString();
             }
         }
-        return "/absolute/path/to/fas-mcp-0.1.0-all.jar";
+        return "/absolute/path/to/fas-mcp-1.0.0-all.jar";
     }
 }

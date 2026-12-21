@@ -6,7 +6,7 @@ stdin/stdout. STDOUT зарезервирован под JSON-RPC, вся диа
 Перед настройкой убедитесь, что сборка есть:
 
 ```bash
-./build.sh          # target/fas-mcp-0.1.0-all.jar
+./build.sh          # target/fas-mcp-1.0.0-all.jar
 ```
 
 и что конфигурация готова:
@@ -23,7 +23,7 @@ cp src/main/resources/application-example.yml config/application.yml
 ```bash
 export JIRA_PAT=... CONFLUENCE_PAT=...
 echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"test","version":"1"}}}' \
-  | java -jar target/fas-mcp-0.1.0-all.jar --config config/application.yml
+  | java -jar target/fas-mcp-1.0.0-all.jar --config config/application.yml
 ```
 
 В STDOUT должен прийти JSON с `serverInfo`.
@@ -44,7 +44,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":
       "command": "java",
       "args": [
         "-jar",
-        "${workspaceFolder}/target/fas-mcp-0.1.0-all.jar",
+        "${workspaceFolder}/target/fas-mcp-1.0.0-all.jar",
         "--config",
         "${workspaceFolder}/config/application.yml"
       ],
@@ -101,7 +101,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":
     "command": "java",
     "args": [
       "-jar",
-      "/absolute/path/to/target/fas-mcp-0.1.0-all.jar",
+      "/absolute/path/to/target/fas-mcp-1.0.0-all.jar",
       "--config",
       "/absolute/path/to/config/application.yml"
     ],
@@ -141,7 +141,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":
       "command": "java",
       "args": [
         "-jar",
-        "/absolute/path/to/fas-mcp-0.1.0-all.jar",
+        "/absolute/path/to/fas-mcp-1.0.0-all.jar",
         "--config",
         "/absolute/path/to/config/application.yml"
       ],
@@ -193,7 +193,7 @@ Claude Desktop **не раскрывает** `${VAR}` внутри блока `e
   '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"t","version":"1"}}}' \
   '{"jsonrpc":"2.0","method":"notifications/initialized"}' \
   '{"jsonrpc":"2.0","id":2,"method":"tools/list"}'; sleep 2) \
-| java -jar target/fas-mcp-0.1.0-all.jar --config config/application.yml 2>/dev/null
+| java -jar target/fas-mcp-1.0.0-all.jar --config config/application.yml 2>/dev/null
 ```
 
 Ожидается 10 инструментов.
@@ -202,11 +202,11 @@ Claude Desktop **не раскрывает** `${VAR}` внутри блока `e
 
 ```bash
 java scripts/StdioProbe.java "$(command -v java)" \
-  target/fas-mcp-0.1.0-all.jar config/application.yml
+  target/fas-mcp-1.0.0-all.jar config/application.yml
 
 # с вызовом инструмента — 4-й аргумент это params tools/call:
 java scripts/StdioProbe.java "$(command -v java)" \
-  target/fas-mcp-0.1.0-all.jar config/application.yml \
+  target/fas-mcp-1.0.0-all.jar config/application.yml \
   '{"name":"get_projects","arguments":{}}'
 ```
 

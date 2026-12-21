@@ -63,6 +63,15 @@ if (-not $mvn) {
 Write-Host "Using JDK:   $javaHome"
 Write-Host "Using Maven: $mvn"
 
+# Single source of truth for the release version: pom.xml.
+# The git tag for a release must be v<VERSION> (e.g. pom 1.0.0 -> tag v1.0.0).
+$version = ([xml](Get-Content "$ScriptDir\pom.xml")).project.version
+if (-not $version) {
+    Write-Error "Cannot determine project version from pom.xml"
+    exit 1
+}
+Write-Host "Project version: $version"
+
 if ($SkipTests) {
     & $mvn -B clean package "-DskipTests"
 } else {
@@ -70,7 +79,7 @@ if ($SkipTests) {
 }
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-$jar = Join-Path $ScriptDir "target\fas-mcp-0.1.0-all.jar"
+$jar = Join-Path $ScriptDir "target\fas-mcp-$version-all.jar"
 if (-not (Test-Path $jar)) {
     Write-Error "Expected artifact not found: $jar"
     exit 1
@@ -81,7 +90,7 @@ Write-Host "Build succeeded."
 Write-Host "  Executable jar: $jar"
 Write-Host "  Size:           $([math]::Round((Get-Item $jar).Length / 1MB, 2)) MB"
 Write-Host ""
-Write-Host "Run with: java -jar target\fas-mcp-0.1.0-all.jar --config config\application.yml"
+Write-Host "Run with: java -jar target\fas-mcp-$version-all.jar --config config\application.yml"
 
 if ($Native) {
     $jpackage = Join-Path $javaHome "bin\jpackage.exe"
@@ -100,14 +109,14 @@ if ($Native) {
         "--type", "app-image",
         "--name", "FAS-Mcp",
         "--input", (Join-Path $ScriptDir "target"),
-        "--main-jar", "fas-mcp-0.1.0-all.jar",
+        "--main-jar", "fas-mcp-$version-all.jar",
         "--main-class", "com.fas.mcp.application.Application",
         "--dest", $dist,
         "--java-options", "-Dfile.encoding=UTF-8",
         "--java-options", "-Dfas.mcp.ui=true",
         "--java-options", "-Xmx512m",
         "--vendor", "FAS",
-        "--app-version", "1.0.0",
+        "--app-version", $version,
         "--description", "FAS-Mcp: read-only MCP server for Jira, Confluence, Bitbucket and GitLab",
         "--copyright", "Copyright (c) 2026 FAS"
     )
@@ -133,14 +142,14 @@ if ($Installer) {
     $commonArgs = @(
         "--name", "FAS-Mcp",
         "--input", (Join-Path $ScriptDir "target"),
-        "--main-jar", "fas-mcp-0.1.0-all.jar",
+        "--main-jar", "fas-mcp-$version-all.jar",
         "--main-class", "com.fas.mcp.application.Application",
         "--dest", $installerDist,
         "--java-options", "-Dfile.encoding=UTF-8",
         "--java-options", "-Dfas.mcp.ui=true",
         "--java-options", "-Xmx512m",
         "--vendor", "FAS",
-        "--app-version", "1.0.0",
+        "--app-version", $version,
         "--description", "FAS-Mcp: read-only MCP server for Jira, Confluence, Bitbucket and GitLab",
         "--copyright", "Copyright (c) 2026 FAS"
     )

@@ -59,7 +59,7 @@ class McpStdioIntegrationTest {
         Files.writeString(file, """
                 server:
                   name: fas-mcp
-                  version: 0.1.0
+                  version: 1.0.0
                 jira:
                   enabled: true
                   base-url: %s
@@ -164,7 +164,7 @@ class McpStdioIntegrationTest {
         assertEquals(1, response.get("id").asInt());
         JsonNode result = response.get("result");
         assertEquals("fas-mcp", result.get("serverInfo").get("name").asText());
-        assertEquals("0.1.0", result.get("serverInfo").get("version").asText());
+        assertEquals("1.0.0", result.get("serverInfo").get("version").asText());
         assertNotNull(result.get("protocolVersion"));
         assertTrue(result.get("capabilities").has("tools"));
         assertTrue(result.get("instructions").asText().contains("search_issues"));

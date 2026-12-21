@@ -20,7 +20,7 @@ public record ServerProperties(
         ConfigSection config) {
 
     public static final String DEFAULT_SERVER_NAME = "fas-mcp";
-    public static final String DEFAULT_SERVER_VERSION = "0.1.0";
+    public static final String DEFAULT_SERVER_VERSION = "1.0.0";
 
     public ServerSection serverOrDefault() {
         return server != null ? server : new ServerSection(DEFAULT_SERVER_NAME, DEFAULT_SERVER_VERSION);

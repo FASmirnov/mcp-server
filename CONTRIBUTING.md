@@ -6,7 +6,7 @@ FAS-Mcp — read-only MCP-сервер для Jira, Confluence, Bitbucket и Git
 ## Сборка и тесты
 
 ```bash
-./build.sh            # тесты + shaded jar (target/fas-mcp-0.1.0-all.jar)
+./build.sh            # тесты + shaded jar (target/fas-mcp-1.0.0-all.jar)
 ./build.sh --installer # + dmg/pkg (macOS), deb/rpm/AppImage (Linux), msi/exe (Windows)
 mvn test              # только тесты
 ```

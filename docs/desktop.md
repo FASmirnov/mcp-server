@@ -15,10 +15,10 @@ Desktop-режим — это JavaFX-окно для настройки конн
 
 ```bash
 # из собранного shaded jar
-java -jar target/fas-mcp-0.1.0-all.jar --desktop
+java -jar target/fas-mcp-1.0.0-all.jar --desktop
 
 # или напрямую класс
-java -cp target/fas-mcp-0.1.0-all.jar com.fas.mcp.desktop.DesktopApplication
+java -cp target/fas-mcp-1.0.0-all.jar com.fas.mcp.desktop.DesktopApplication
 ```
 
 Native-сборка (`./build.sh --native`, `build.ps1 -Native`) открывает desktop-режим по умолчанию:

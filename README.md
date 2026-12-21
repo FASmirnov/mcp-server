@@ -79,7 +79,7 @@ Desktop-коннекторы регистрируют те же tools с пре�
 ./build.ps1             # Windows (PowerShell)
 ```
 
-Готовый артефакт: `target/fas-mcp-0.1.0-all.jar` (self-contained, ~16 МБ).
+Готовый артефакт: `target/fas-mcp-1.0.0-all.jar` (self-contained, ~16 МБ).
 
 Установщики для macOS/Linux/Windows собираются флагами `--installer` / `-Installer` на целевой ОС
 (`dmg`, `deb`/`rpm`, `msi`/`exe`). Подробности — в [docs/packaging.md](docs/packaging.md).
@@ -117,7 +117,7 @@ export CONFLUENCE_PAT="<ваш-confluence-pat>"
 ### 3. Проверьте запуск
 
 ```bash
-java -jar target/fas-mcp-0.1.0-all.jar --config config/application.yml
+java -jar target/fas-mcp-1.0.0-all.jar --config config/application.yml
 ```
 
 Сервер молчит в STDOUT и пишет диагностику в STDERR. Нажмите `Ctrl+C` для остановки.
@@ -125,9 +125,9 @@ java -jar target/fas-mcp-0.1.0-all.jar --config config/application.yml
 ### Desktop-режим (окно настройки коннекторов)
 
 ```bash
-java -jar target/fas-mcp-0.1.0-all.jar --desktop
+java -jar target/fas-mcp-1.0.0-all.jar --desktop
 # или
-java -cp target/fas-mcp-0.1.0-all.jar com.fas.mcp.desktop.DesktopApplication
+java -cp target/fas-mcp-1.0.0-all.jar com.fas.mcp.desktop.DesktopApplication
 ```
 
 В окне можно добавлять Jira/Confluence коннекторы через диалог, выбирать PAT или логин/пароль, проверять подключение,
@@ -154,7 +154,7 @@ STDIO-режим для MCP-клиентов тоже читает `connectors.j
       "command": "java",
       "args": [
         "-jar",
-        "/absolute/path/to/fas-mcp-0.1.0-all.jar",
+        "/absolute/path/to/fas-mcp-1.0.0-all.jar",
         "--config",
         "/absolute/path/to/config/application.yml"
       ],
@@ -182,7 +182,7 @@ STDIO-режим для MCP-клиентов тоже читает `connectors.j
       "command": "java",
       "args": [
         "-jar",
-        "${workspaceFolder}/target/fas-mcp-0.1.0-all.jar",
+        "${workspaceFolder}/target/fas-mcp-1.0.0-all.jar",
         "--config",
         "${workspaceFolder}/config/application.yml"
       ],
@@ -210,7 +210,7 @@ STDIO-режим для MCP-клиентов тоже читает `connectors.j
     "command": "java",
     "args": [
       "-jar",
-      "/absolute/path/to/fas-mcp-0.1.0-all.jar",
+      "/absolute/path/to/fas-mcp-1.0.0-all.jar",
       "--config",
       "/absolute/path/to/config/application.yml"
     ],
