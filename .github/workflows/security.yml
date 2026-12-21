@@ -14,11 +14,13 @@ jobs:
     # google/osv-scanner-action is a reusable workflow, not a runnable action:
     # its root action.yml has no `runs:` section.
     permissions:
-      actions: read
-      security-events: write
       contents: read
     uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@v2.8.0
     with:
+      # SARIF upload needs Code Scanning, which is unavailable on private repos
+      # without GitHub Advanced Security. Scan results still fail the job via
+      # fail-on-vuln and are printed in the log.
+      upload-sarif: false
       scan-args: |-
         -r
         ./
