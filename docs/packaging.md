@@ -8,6 +8,10 @@
 
 Установщики нужно собирать **на целевой ОС**: `jpackage` упаковывает JavaFX natives и JRE под текущую платформу.
 
+В GitHub Actions это делает job `installers` в `.github/workflows/build.yml` (матрица
+ubuntu/windows/macos, артефакты `installers-<os>`): Linux собирает deb+rpm+AppImage,
+macOS — dmg+pkg, Windows — msi+exe (WiX/Inno Setup ставятся через choco).
+
 ## Команды
 
 ### macOS
@@ -45,11 +49,16 @@
 
 ## Подпись и распространение
 
-По умолчанию установщики **не подписаны**. Для macOS Gatekeeper/Windows SmartScreen это нормально для локальной установки, но для публичной раздачи нужна подпись:
+Установщики собираются **без подписи**: платных сертификатных программ (Apple Developer,
+Authenticode CA, Azure Trusted Signing) нет, поэтому SmartScreen/Gatekeeper будут
+предупреждать при установке — для внутреннего использования это нормально.
 
-- macOS: Apple Developer ID + `notarytool`;
-- Windows: Authenticode certificate;
-- Linux: репозиторий пакетов или собственный канал обновлений.
+Если позже понадобится подпись:
+
+- Windows: Authenticode через `signtool` (OV/EV-сертификат или Azure Trusted Signing);
+- macOS: Apple Developer ID + `notarytool` (jpackage: `--mac-sign`, `--mac-notarize`);
+- Linux: репозиторий пакетов; при необходимости `dpkg-sig`/`rpm --addsign` (GPG)
+  и `gpg --detach-sign` для AppImage.
 
 ## Ассеты установщика
 

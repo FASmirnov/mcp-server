@@ -78,7 +78,7 @@ find_maven() {
     command -v mvn
     return 0
   fi
-  for candidate in "$SCRIPT_DIR"/.tools/apache-maven-*/bin/mvn; do
+  for candidate in "$SCRIPT_DIR"/.tools/apache-maven-*/bin/mvn "$SCRIPT_DIR/mvnw"; do
     if [[ -x "$candidate" ]]; then
       echo "$candidate"
       return 0

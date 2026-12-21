@@ -37,6 +37,8 @@ function Find-JavaHome {
 function Find-Maven {
     $mvnCmd = Get-Command mvn -ErrorAction SilentlyContinue
     if ($mvnCmd) { return $mvnCmd.Source }
+    $mvnw = Join-Path $ScriptDir "mvnw.cmd"
+    if (Test-Path $mvnw) { return $mvnw }
     foreach ($candidate in Get-ChildItem -Path "$ScriptDir\.tools" -Directory -Filter "apache-maven-*" -ErrorAction SilentlyContinue) {
         $mvn = Join-Path $candidate.FullName "bin\mvn.cmd"
         if (Test-Path $mvn) { return $mvn }

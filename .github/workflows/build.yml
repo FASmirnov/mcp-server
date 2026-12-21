@@ -33,3 +33,59 @@ jobs:
           name: fas-mcp-jar
           path: target/fas-mcp-*-all.jar
           if-no-files-found: error
+
+  installers:
+    name: Installers (${{ matrix.os }})
+    needs: build
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+
+      - name: Install Linux packaging tools
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm fakeroot
+          # appimagetool is optional: build.sh skips AppImage when it is absent.
+          curl -fsSL -o /tmp/appimagetool \
+            "https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage" \
+            && chmod +x /tmp/appimagetool \
+            && sudo mv /tmp/appimagetool /usr/local/bin/appimagetool \
+            || echo "appimagetool download failed; AppImage will be skipped"
+
+      - name: Install Windows packaging tools
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          choco install wixtoolset innosetup -y
+          refreshenv
+
+      - name: Build installers (Unix)
+        if: runner.os != 'Windows'
+        env:
+          # appimagetool is an AppImage itself and needs FUSE; extract-and-run
+          # avoids the dependency on libfuse2 in CI runners.
+          APPIMAGE_EXTRACT_AND_RUN: "1"
+        run: ./build.sh --installer --skip-tests
+
+      - name: Build installers (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: .\build.ps1 -Installer -SkipTests
+
+      - name: Upload installers
+        uses: actions/upload-artifact@v4
+        with:
+          name: installers-${{ matrix.os }}
+          path: dist/installers/*
+          if-no-files-found: error
