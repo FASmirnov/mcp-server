@@ -305,7 +305,7 @@ if [[ "$BUILD_INSTALLER" -eq 1 ]]; then
       rpm)
         extra_args=(--linux-rpm-package-name fas-mcp --linux-menu-group "Utility")
         ;;
-      msi)
+      msi|exe)
         extra_args=(--win-dir-chooser --win-menu --win-shortcut)
         ;;
     esac

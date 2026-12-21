@@ -157,10 +157,8 @@ if ($Installer) {
 
     $built = 0
     foreach ($type in @("msi", "exe")) {
-        $extraArgs = @()
-        if ($type -eq "msi") {
-            $extraArgs = @("--win-dir-chooser", "--win-menu", "--win-shortcut")
-        }
+        # Shortcut/menu/dir-chooser flags apply to both installer types.
+        $extraArgs = @("--win-dir-chooser", "--win-menu", "--win-shortcut")
         $allArgs = @("--type", $type) + $commonArgs + $extraArgs
         Write-Host ""
         Write-Host "Creating $type installer (this may take a few minutes)..."
